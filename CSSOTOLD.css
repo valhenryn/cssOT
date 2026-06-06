@@ -1,0 +1,5561 @@
+:root,:root,
+[data-theme="light"] {
+	--dark1: #171717;
+	--dark2: #272727;
+	--dark3: #373737;
+	--dark4: #202020;
+    --light: #d22525;
+    --light-color1: #140f0f;
+    --light-blend: darken;
+    --text-on-light: #000;
+    --light-bg: #090108;
+    --light-background: var(--light);
+    --light-bg2: #401a1f;
+    --light-bg3: #65161c;
+    --desc-light: rgba(65, 27, 32, 0.8);
+    --desc1-light: rgba(65, 27, 32, 1);
+    --desc2-light: rgba(126, 0, 0, 0.85);
+    --shad-light: #d22525;
+    --bann-light: url("https://i.imgur.com/0Tgd4xq.png");
+    --dark: #5daef3;
+    --dark-color1: #0b051e;
+    --dark-blend: multiply;
+    --dark-background: var(--dark);
+    --text-on-dark: #fff;
+    --dark-bg: #140640;
+    --dark-bg2: #223766;
+    --desc-dark: rgba(27, 32, 65, 0.8);
+    --desc1-dark: rgba(27, 32, 65, 1);
+    --desc2-dark: rgba(14, 38, 62, 0.85);
+    --shad-dark:  #5daef3;
+    --dark-bg3: #0d1a3e;
+    --bann-dark: url("https://i.imgur.com/qnLgq3V.png");
+    --listsujback: rgba(32, 29, 29, 0.72);
+    --listposteurback: #87212b;
+    --listtopictitle: #b33441;
+    /* Theme Colors */
+    --pink: #a676f3;
+    --pink-color1: #0b060e;
+    --pink-blend: multiply;
+    --pink-background: var(--pink);
+    --text-on-pink: #fff;
+    --pink-bg: #130d1c;
+    --pink-bg2: #2d1b44;
+    --desc-pink: rgba(24, 19, 40, 0.8);
+    --desc1-pink: rgba(24, 19, 40, 1);
+    --desc2-pink: rgba(37, 14, 72, 0.85);
+    --shad-pink:  #a676f3;
+    --pink-bg3: #4a2d70;
+    --bann-pink: url("https://i.imgur.com/RyrYWce.png");
+    --blue: #bf3e00;
+    --blue-color1: #560707;
+    --blue-blend: screen;
+    --darker-blue: var(--blue);
+    --blue-background: var(--blue);
+    --text-on-blue: #fff;
+    --blue-bg: #f0dac0;
+    --blue-bg2: #6c0303;
+    --desc-blue: rgba(114, 14, 14, 0.8);
+    --desc1-blue: rgba(108, 7, 7, 1);
+    --desc2-blue: rgba(135, 26, 26, 0.85);
+    --shad-blue: #bf3e00;
+    --blue-bg3: #90240e;
+    --bann-blue: url("https://i.imgur.com/Mt3d1xh.png");
+    --yellow: #dbdbdb;
+    --yellow-color1: #040304;
+    --yellow-blend: darken;
+    --darker-yellow: var(--yellow);
+    --yellow-background: var(--yellow);
+    --text-on-yellow: #000;
+    --yellow-bg: #cfcfcf;
+    --yellow-bg2: #585460;
+    --desc-yellow: rgba(24, 24, 24, 0.8);
+    --desc1-yellow: rgba(24, 24, 24, 1);
+    --desc2-yellow: rgba(24, 24, 24, 0.85);
+    --shad-yellow: rgba(90, 90, 90, 1);
+    --yellow-bg3: #2d2a30;
+    --bann-yellow: url("https://i.imgur.com/GlZOORV.png");
+    /* default styles */
+    --bg-color: var(--light-background);
+    --text-color: var(--text-on-light);
+    --color1: var(--light-color1);
+    --blend: var(--light-blend);
+    --bann: var(--bann-light);
+    --bgdesc: var(--desc-light);
+    --bgdesc1: var(--desc1-light);
+    --bgdesc2: var(--desc2-light);
+    --shad: var(--shad-light);
+    --quinze-color: #aaaaaa;
+}
+
+[data-theme="pink"] {
+    --bg-color: var(--pink-background);
+    --text-color: var(--text-on-pink);
+    --color1: var(--pink-color1);
+    --blend: var(--pink-blend);
+    --bg: var(--pink-bg);
+    --bg2: var(--pink-bg2);
+    --bann: var(--bann-pink);
+    --bgdesc: var(--desc-pink);
+    --bgdesc1: var(--desc1-pink);
+    --bgdesc2: var(--desc2-pink);
+    --shad: var(--shad-pink);
+    --bg3: var(--pink-bg3);
+    --listsujback: rgba(32, 29, 29, 0.72);
+    --listposteurback: #604287;
+    --listtopictitle: #a378db;
+}
+
+[data-theme="blue"] {
+    --bg-color: var(--blue-background);
+    --text-color: var(--text-on-blue);
+    --color1: var(--blue-color1);
+    --blend: var(--blue-blend);
+    --bg: var(--blue-bg);
+    --bg2: var(--blue-bg2);
+    --bann: var(--bann-blue);
+    --bgdesc: var(--desc-blue);
+    --bgdesc1: var(--desc1-blue);
+    --bgdesc2: var(--desc2-blue);
+    --shad: var(--shad-blue);
+    --bg3: var(--blue-bg3);
+    --listsujback: #CD783C;
+    --listposteurback:#BD5E26;
+    --listtopictitle: #912d2d;
+}
+
+[data-theme="dark"] {
+    --bg-color: var(--dark-background);
+    --text-color: var(--text-on-dark);
+    --color1: var(--dark-color1);
+    --blend: var(--dark-blend);
+    --bg: var(--dark-bg);
+    --bg2: var(--dark-bg2);
+    --bann: var(--bann-dark);
+    --bgdesc: var(--desc-dark);
+    --bgdesc1: var(--desc1-dark);
+    --bgdesc2: var(--desc2-dark);
+    --shad: var(--shad-dark);
+    --bg3: var(--dark-bg3);
+    --listsujback: rgba(32, 29, 29, 0.72);
+    --listposteurback: #364f89;
+    --listtopictitle: #6884c7;
+}
+
+[data-theme="yellow"] {
+    --bg-color: var(--yellow-background);
+    --text-color: var(--text-on-yellow);
+    --color1: var(--yellow-color1);
+    --blend: var(--yellow-blend);
+    --bg: var(--yellow-bg);
+    --bg2: var(--yellow-bg2);
+    --bann: var(--bann-yellow);
+    --bgdesc: var(--desc-yellow);
+    --bgdesc1: var(--desc1-yellow);
+    --bgdesc2: var(--desc2-yellow);
+    --shad: var(--shad-yellow);
+    --bg3: var(--yellow-bg3);
+    --listsujback: #2D2A30;
+    --listposteurback: #1d1920;
+    --listtopictitle: #a7a1b3;
+}
+
+
+/**************CATADMIN*****************/
+
+.forum-perso-link[href^="/f1-"]+.blocFO {
+    width: 400px;
+    height: 447px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 400px;
+    height: 317px;
+    background: var(--bg-color);
+    mix-blend-mode: var(--blend);
+    z-index: 60;
+    position: absolute;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .blocleft {
+    width: 360px;
+    height: 277px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    margin-top: 0px;
+    z-index: 90;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .lstMSG {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .forumlink {
+    width: 417px!important;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+    max-width: initial;
+}
+
+.forum-perso-link[href^="/f1-"] + .blocFO .forumlink a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    max-width: initial;
+    padding: 0px;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .lstSJT {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .blocmid {
+    background: var(--bgdesc1);
+    width: 305px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 90px;
+    overflow: hidden;
+    padding-left: 75px;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .iconMSG {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .descFO {
+    height: 90px;
+    padding-right: 0px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+    margin-left: 20px;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .descFO p {
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .descFO img {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .nbrMSG {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .nbrSJT {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .blocright {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .lastavaFO {
+    display: none;
+
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .ttlFO {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 10px;
+    letter-spacing: 3px;
+}
+
+.forum-perso-link[href^="/f1-"] +.blocFO .ttlFO:after {
+    display: block;
+    content: 'Encyclopédie';
+        -webkit-text-stroke: 1px rgb(225,225,225,61%);
+    position: absolute;
+    top: 16px;
+    z-index: 1;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+    
+}
+
+.forum-perso-link[href^="/f1-"] + .blocFO span.forumlink {
+    transform: rotate(-90deg);
+    display: block;
+    position: relative;
+    top: 160px;
+    left: -184px;
+}
+
+/***PREZ**/
+
+.forum-perso-link[href^="/f4-"]+.blocFO {
+    width: 600px;
+    height: 150px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    margin-left: -5px;
+    vertical-align: top;
+    float: right;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 600px;
+    height: 185px;
+    background: var(--bg-color);
+    mix-blend-mode: var(--blend);
+    z-index: 60;
+    position: absolute;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .blocleft {
+    width: 560px;
+    height: 140px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    margin-top: 0px;
+    z-index: 90;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .forumlink {
+    width: 350px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+    display: block;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .blocmid {
+    background: none;
+    width: 560px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 45px;
+    overflow: hidden;
+    padding-left: 20px;
+    margin-top: -80px;
+    z-index: 110;
+    Position: relative;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 50px;
+    height: 50px;
+    overflow: hidden;
+    border: 7px solid black;
+    margin-left: 495px;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .lastavaFO img {
+    height: 70px !important;
+    margin-left: 0px;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .blocright {
+    display: none;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .descFO {
+    display: none;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 250px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -65px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    width: 250px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: white;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 535px;
+    margin-top: 32px;
+    vertical-align: bottom;
+}
+
+/***FORUM**/
+
+.forum-perso-link[href^="/f5-"]+.blocFO {
+    width: 300px;
+    height: 261px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    margin-left: 400px;
+    vertical-align: top;
+    float: left;
+    margin-top: -262px;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 300px;
+    height: 262px;
+    background: var(--bgdesc2);
+    /* mix-blend-mode: var(--blend); */
+    z-index: 60;
+    position: absolute;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .blocleft {
+    width: 300px;
+    height: 140px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    margin-top: 0;
+    z-index: 90;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .forumlink {
+    max-width: 200px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .blocmid {
+    background: none;
+    width: 259px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 121px;
+    overflow: hidden;
+    padding-left: 20px;
+    margin-top: -80px;
+    z-index: 110;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 35px;
+    height: 35px;
+    overflow: hidden;
+    border: 7px solid #000;
+    margin-left: 210px;
+    margin-top: 0px;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .lastavaFO img {
+    height: 35px !important;
+    margin-left: 0px;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .blocright {
+    display: none;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .descFO {
+    height: 77px;
+    padding-right: 10px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 185px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -49px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    max-width: 265px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: #fff;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 175px;
+    margin-top: -55px;
+    vertical-align: bottom;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .nbrMSG {
+    background: var(--color1);
+    color: #fff;
+    margin-top: 12px;
+    display: inline-block;
+    width: 104px;
+    padding: 9px;
+    margin-right: 0px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .nbrSJT {
+    margin-left: 14px;
+}
+
+/***JOURNAL**/
+
+.forum-perso-link[href^="/f78-"]+.blocFO {
+    width: 300px;
+    height: 261px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    margin-left: 700px;
+    vertical-align: top;
+    float: left;
+    margin-top: -262px;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 300px;
+    height: 262px;
+    background: var(--bgdesc2);
+    /* mix-blend-mode: var(--blend); */
+    z-index: 60;
+    position: absolute;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .blocleft {
+    width: 260px;
+    height: 140px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    margin-top: 0;
+    z-index: 90;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .forumlink {
+    max-width: 255px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .blocmid {
+    background: none;
+    width: 260px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 121px;
+    overflow: hidden;
+    padding-left: 20px;
+    margin-top: -80px;
+    z-index: 110;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 35px;
+    height: 35px;
+    overflow: hidden;
+    border: 7px solid #000;
+    margin-left: 210px;
+    margin-top: 0px;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .lastavaFO img {
+    height: 35px !important;
+    margin-left: 0px;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .blocright {
+    display: none;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .descFO {
+    height: 77px;
+    padding-right: 10px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 185px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -49px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    max-width: 255px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: #fff;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 178px;
+    margin-top: -55px;
+    vertical-align: bottom;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .nbrMSG {
+    background: var(--color1);
+    color: #fff;
+    margin-top: 12px;
+    display: inline-block;
+    width: 105px;
+    padding: 9px;
+    margin-right: 0px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .nbrSJT {
+    margin-left: 14px;
+}
+
+/***HRP**/
+
+.forum-perso-link[href^="/f12-"]+.blocFO {
+    width: 333px;
+    height: 455px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    display: inline-block;
+    margin-left: 0px;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 333px;
+    height: 455px;
+    position: absolute;
+    background: var(--bg-color);
+    mix-blend-mode: var(--blend);
+    z-index: 2;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .blocleft {
+    width: 450px;
+    height: 86px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .forumlink {
+    max-width: 200px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .blocmid {
+    background: var(--bgdesc);
+    width: 293px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 188px;
+    overflow: hidden;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 45px;
+    height: 45px;
+    overflow: hidden;
+    border: 7px solid #000;
+    margin-left: 235px;
+    margin-top: 0;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .lastavaFO img {
+    height: 45px !important;
+    margin-left: 0px;
+    width: auto;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .blocright {
+    display: inline-block;
+    width: 292px;
+    vertical-align: top;
+    text-transform: uppercase;
+    overflow: hidden;
+    padding-right: 0;
+    position: relative;
+    z-index: 4;
+    height: 61px;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .ssFOFObloc {
+    height: 62px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    margin: 0 auto;
+    margin-left: -3px;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .ssFOFO a {
+    background: var(--color1);
+    color: #fff;
+    padding: 5px;
+    margin-bottom: 14px;
+    display: block;
+    width: 286px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .descFO {
+    height: 145px;
+    padding-right: 10px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 210px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -60px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    max-width: 250px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: #fff;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 272px;
+    margin-top: -23px;
+    vertical-align: bottom;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .nbrMSG {
+    background: var(--color1);
+    color: #fff;
+    margin-top: 12px;
+    display: inline-block;
+    width: 121px;
+    padding: 9px;
+    margin-right: 0px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .nbrSJT {
+    margin-left: 14px;
+}
+
+/***HRP1**/
+
+.forum-perso-link[href^="/f13-"]+.blocFO {
+    width: 333px;
+    height: 455px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    display: inline-block;
+    margin-left: -4px;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 333px;
+    height: 455px;
+    position: absolute;
+    background: var(--bg-color);
+    mix-blend-mode: var(--blend);
+    z-index: 2;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .blocleft {
+    width: 450px;
+    height: 86px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .forumlink {
+    max-width: 200px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .blocmid {
+    background: var(--bgdesc);
+    width: 293px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 188px;
+    overflow: hidden;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 45px;
+    height: 45px;
+    overflow: hidden;
+    border: 7px solid #000;
+    margin-left: 235px;
+    margin-top: 0;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .lastavaFO img {
+    height: 45px !important;
+    margin-left: 0px;
+    width: auto;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .blocright {
+    display: inline-block;
+    width: 292px;
+    vertical-align: top;
+    text-transform: uppercase;
+    overflow: hidden;
+    padding-right: 0;
+    position: relative;
+    z-index: 4;
+    height: 61px;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .ssFOFObloc {
+    height: 62px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    margin: 0 auto;
+    margin-left: -3px;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .ssFOFO a {
+    background: var(--color1);
+    color: #fff;
+    padding: 5px;
+    margin-bottom: 14px;
+    display: block;
+    width: 286px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .descFO {
+    height: 145px;
+    padding-right: 10px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 210px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -60px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    max-width: 250px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: #fff;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 272px;
+    margin-top: -23px;
+    vertical-align: bottom;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .nbrMSG {
+    background: var(--color1);
+    color: #fff;
+    margin-top: 12px;
+    display: inline-block;
+    width: 121px;
+    padding: 9px;
+    margin-right: 0px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .nbrSJT {
+    margin-left: 14px;
+}
+
+/***HRP2**/
+
+.forum-perso-link[href^="/f14-"]+.blocFO {
+    width: 333px;
+    height: 455px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    display: inline-block;
+    margin-left: -4px;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 333px;
+    height: 455px;
+    position: absolute;
+    background: var(--bg-color);
+    mix-blend-mode: var(--blend);
+    z-index: 2;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .blocleft {
+    width: 450px;
+    height: 86px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .forumlink {
+    max-width: 200px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .blocmid {
+    background: var(--bgdesc);
+    width: 293px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 188px;
+    overflow: hidden;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 45px;
+    height: 45px;
+    overflow: hidden;
+    border: 7px solid #000;
+    margin-left: 235px;
+    margin-top: 0;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .lastavaFO img {
+    height: 45px !important;
+    margin-left: 0px;
+    width: auto;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .blocright {
+    display: inline-block;
+    width: 292px;
+    vertical-align: top;
+    text-transform: uppercase;
+    overflow: hidden;
+    padding-right: 0;
+    position: relative;
+    z-index: 4;
+    height: 61px;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .ssFOFObloc {
+    height: 62px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    margin: 0 auto;
+    margin-left: -3px;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .ssFOFO a {
+    background: var(--color1);
+    color: #fff;
+    padding: 5px;
+    margin-bottom: 14px;
+    display: block;
+    width: 286px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .descFO {
+    height: 145px;
+    padding-right: 10px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 210px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -60px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    max-width: 250px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: #fff;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 272px;
+    margin-top: -23px;
+    vertical-align: bottom;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .nbrMSG {
+    background: var(--color1);
+    color: #fff;
+    margin-top: 12px;
+    display: inline-block;
+    width: 121px;
+    padding: 9px;
+    margin-right: 0px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .nbrSJT {
+    margin-left: 14px;
+}
+
+/*******OLDPREZ*****/
+
+.CadrePRésentationIntérieur{
+    border: 1px solid white; color: black;
+  }
+  .CadreCaractèreIntérieur{
+    border: 1px solid white; color: black;
+  }
+  .BlocLienIntérieur{
+    border: 1px solid white; color: black;
+  }
+  
+  .CadreCaractère{
+    width: 330px;
+    padding: 10px;
+    background: #E9E9E9;
+    overflow: auto; 
+    height: 205px;
+    margin-left: 5px;
+  }
+  
+  .BlocLien{
+   width: 350px;
+      background: #E9E9E9;
+    overflow: Auto;
+    height: 200px;
+    padding: 10px;
+  }
+  .blocprez{
+   font-size: 9px; 
+    width: 375px; 
+    height: 160px; 
+    line-height: 10px; 
+    overflow-y: auto; 
+    overflow-x: hidden; 
+    margin-left: 10px; 
+    margin-top: 7px; 
+    padding: 5px; 
+    padding-top: 0px; 
+    padding-bottom: 0px; 
+    text-align: left; 
+  }
+  
+  .titreprez{
+   background: black;
+    color: var(--color7);
+    font-size: 20px;
+    height: 40px;
+    padding: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 385px;
+    overflow: hidden;
+    text-align: center;
+    valign: center;
+    font-family: oswald;
+    margin-left: 0px;
+  }
+  
+  .titreprez2{
+   background: black;
+    color: var(--huit-color);
+    font-size: 20px;
+    height: 40px;
+    padding: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 385px;
+    overflow: hidden;
+    text-align: center;
+    valign: center;
+    font-family: oswald;
+    margin-left: 0px;
+  }
+  
+  .presentation{background: black;
+    color: var(--huit-color);
+    font-size: 20px;
+    height: 40px;
+    padding: 5px;
+    padding-top: 10px;
+    width: 510px;
+    overflow: hidden;
+    text-align: center;
+    valign: center;
+    font-family: oswald;
+  }
+
+    .fullPDF{
+    margin: 0 auto;
+    padding: 0 auto;
+    }
+    .bgPDF{
+    width:800px;
+    height: 380px;
+    background: url('https://i.imgur.com/NHTO9LF.png');
+    }
+    .avaPDF{
+        display: inline-block;
+        border: 5px solid #1c1c1c;
+        margin: 0 auto;
+        padding: 0;
+        margin-top: 30px;
+        margin-left: 30px;
+        position: relative;
+        z-index: 4;
+    }
+    .pseudoPDF{
+    width: 425px;
+    background: none;
+    padding: 20px;
+    margin-left:10px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-family: arial;
+    text-shadow: 2px 2px 3px black;
+    display: inline-block;
+    margin-top: 0px;
+    vertical-align: top;
+        position: relative;
+        z-index: 4;
+    }
+    .quotePDF{
+    font-size: 14px;
+    font-family: arial;
+    text-shadow: 2px 2px 3px black;
+    text-transform: lowercase;
+    }
+    .infosPDF{
+    padding: 20px;
+    width:250px;
+    text-align: justify;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    display: inline-block;
+    height: 340px;
+    margin-top: -245px;
+    overflow: hidden;
+        position: relative;
+        z-index: 5;
+    }
+    .ttlePDF{
+    width: 250px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-family: arial;
+    text-shadow: 2px 2px 3px black;
+    display: inline-block;
+    text-align: center;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+    display:block;
+    position: relative;
+    z-index: 100;
+    }
+    .ttle1PDF{
+    width: 200px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-family: arial;
+    text-shadow: 2px 2px 3px black;
+    display: inline-block;
+    text-align: center;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    display:block;
+    margin-top:10px;
+    position: relative;
+    z-index: 100;
+    }
+    .ttle2PDF{
+    width: 200px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-family: arial;
+    text-shadow: 2px 2px 3px black;
+    display: inline-block;
+    text-align: center;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    display:block;
+    margin-top:10px;
+    position: relative;
+    z-index: 100;
+    }
+    .infosblocPDF{
+    margin-top: 20px;
+    height: 269px;
+    overflow: auto;
+    padding-right: 10px;
+    }
+    .separationPDF{
+        width: 800px;
+        height: 50px;
+        margin-top:-53px;
+        position:relative;
+        z-index:100;
+        background: rgb(6, 6, 6);
+    background: linear-gradient(0deg, rgb(6, 6, 6) 0%, rgba(6, 6, 6, 0) 100%);
+    }
+    .bloc1PDF{
+        width:800px;
+        height: auto;
+        background: rgb(6, 6, 6);
+        margin-top: -10px;
+    }
+    .physiquePDF{    
+        width: 720px;
+    background: none;
+    height: auto;
+    padding: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+    color: white;
+    overflow: auto;
+    text-align: justify;
+    display: inline-flex;
+    vertical-align: top;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+    .icnPHYSPDF{
+        display:inline-block;
+        margin-top: -35px;
+        margin-left: 60px;
+        border-radius: 250px;
+        border: 5px solid black;
+    }
+    .lienPDF{
+        width: 225px;
+    height: 128px;
+    background: rgb(31, 31, 31);
+    margin-bottom: 20px;
+    filter: saturate(0);
+    }
+    .lienimgPDF{
+        opacity: 1;
+        z-index: 4;
+    position:relative;
+    transition: all .5s ease;
+    }
+    .lienimgPDF:hover{
+        opacity: 0;
+    transition: all .5s ease;
+    }
+    .descPDF{
+    overflow: auto;
+        width: 205px;
+    height: 88px;
+    margin-top: -125px;
+    padding: 10px;
+    line-height: 12px;
+    z-index: 3;
+    position:relative;
+    }
+    .colorPDF{
+        mix-blend-mode: multiply;
+        background-color: var(--bg-color);
+        position: absolute;
+        z-index: 4;
+        height: 380px;
+        width: 800px; 
+    }
+    .txtPDF{
+        border: 1px solid rgb(38, 38, 38);
+        width: 800px;
+        color: rgb(72, 72, 72);
+        text-align: justify;
+        padding: 30px;
+        margin: 0 auto;
+        background: #0f0f0f;
+        height:auto;
+    }
+
+    /**** PREDEF *****/
+
+    .fullPDF2{
+        margin: 0 auto;
+        padding: 0 auto; font-size: 12px;
+        }
+        .bgPDF2{
+        width:800px;
+        height: 380px;
+        background: url('https://i.imgur.com/NHTO9LF.png');
+        }
+        .avaPDF2{
+            display: inline-block;
+            border: 5px solid #1c1c1c;
+            margin: 0 auto;
+            padding: 0;
+            margin-top: 30px;
+            margin-left: 30px;
+            position: relative;
+            z-index: 4;
+        }
+        .pseudoPDF2{
+        width: 425px;
+        background: none;
+        padding: 20px;
+        margin-left:10px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        margin-top: 0px;
+        vertical-align: top;
+            position: relative;
+            z-index: 4;
+        }
+        .quotePDF2{
+        font-size: 14px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        text-transform: lowercase;
+        }
+        .infosPDF2{
+        padding: 20px;
+        width:250px;
+        text-align: justify;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        display: inline-block;
+        height: 340px;
+        margin-top: -240px;
+        overflow: hidden;
+            position: relative;
+            z-index: 5;
+        }
+        .ttlePDF2{
+        width: 250px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        display:block;
+        position: relative;
+        z-index: 100;
+        }
+        .ttle1PDF2{
+        width: 200px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        display:block;
+        margin-top:10px;
+        position: relative;
+        z-index: 100;
+        }
+        .ttle2PDF2{
+        width: 200px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        display:block;
+        margin-top:10px;
+        position: relative;
+        z-index: 100;
+        }
+        .infosblocPDF2{
+        margin-top: 20px;
+        height: 269px;
+        overflow: auto;
+        padding-right: 10px;
+        }
+        .separationPDF2{
+            width: 800px;
+            height: 50px;
+            margin-top:-50px;
+            position:relative;
+            z-index:100;
+            background: rgb(6, 6, 6);
+        background: linear-gradient(0deg, rgb(6, 6, 6) 0%, rgba(6, 6, 6, 0) 100%);
+        }
+        .bloc1PDF2{
+            width:800px;
+            height: auto;
+            background: rgb(6, 6, 6);
+            margin-top: -10px;
+        }
+        .physiquePDF2{    
+            width: 720px;
+        background: none;
+        height: auto;
+        padding: 20px;
+        margin-top: 20px;
+        margin-left: 20px;
+        color: white;
+        overflow: auto;
+        text-align: justify;
+        display: inline-flex;
+        vertical-align: top;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+        .icnPHYSPDF2{
+            display:inline-block;
+            margin-top: -35px;
+            margin-left: 60px;
+            border-radius: 250px;
+            border: 5px solid black;
+        }
+        .lienPDF3{
+            width: 225px;
+        height: 128px;
+        background: rgb(31, 31, 31);
+        margin-bottom: 20px;
+        filter: saturate(0);
+        }
+        .lienimgPDF3{
+            opacity: 1;
+            z-index: 4;
+            width: 225px!important;
+        height: 128px;
+        position:relative;
+        transition: all .5s ease;
+        }
+        .lienimgPDF3 img{
+            opacity: 1;
+            z-index: 4;
+            width: 225px!important;
+        height: 128px;
+        position:relative;
+        transition: all .5s ease;
+        }
+        .lienPDF3:hover .descPDF2{
+            opacity: 1;
+            z-index: 4;
+        transition: all .5s ease;
+        }
+
+        .lienPDF3:hover .lienimgPDF3 {
+            opacity: 0;
+        }
+
+        .descPDF2{
+        overflow: auto;
+        opacity: 0;
+        transition: all .5s ease;
+            width: 205px;
+        height: 99px;
+        margin-top: -125px;
+        padding: 10px;
+        line-height: 12px;
+        z-index: 3;
+        position:relative;
+        }
+        .colorPDF2{
+            mix-blend-mode: multiply;
+            background-color: var(--bg-color);
+            position: absolute;
+            z-index: 4;
+            height: 380px;
+            width: 800px; 
+        }
+        .txtPDF2{
+            border: 1px solid rgb(38, 38, 38);
+            width: 800px;
+            color: rgb(72, 72, 72);
+            text-align: justify;
+            padding: 30px;
+            margin: 0 auto;
+            background: #0f0f0f;
+            height:auto;
+        }
+
+
+    /********* ADMIN *********/
+
+    .txtADM{
+        border: 1px solid rgb(38, 38, 38);
+        width: 540px;
+        color: rgb(72, 72, 72);
+        text-align: justify;
+        padding: 30px;
+        margin: 0 auto;
+        background: #0f0f0f;
+    }
+    .txtADMint{
+        background: rgb(0, 0, 0);
+        padding: 30px;
+    }
+    .ttlADM{
+    background: var(--bg3);
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 10px;;
+    }
+    .imgADM img{
+        width: 540px;
+        height: auto; 
+    }
+    .imgADM{
+        height: 220px;
+        width: 540px; 
+        overflow: hidden; 
+        box-shadow: inset 0 0 10px #dcb56e;
+        filter: saturate(0);
+        position: relative;
+        z-index: 1;
+    }
+    .colorADM{
+        mix-blend-mode: multiply;
+        background-color: var(--bg-color);
+        position: absolute;
+        z-index: 4;
+        height: 220px;
+        width: 540px; 
+    }
+    .sepADM{
+    width: 540px;
+    height: 50px;
+    margin-top:-50px;
+    position:relative;
+    z-index:100;
+    background: rgb(0, 0, 0);
+background: linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%);
+    }
+    .ssADM{
+    border-bottom: 2px dotted var(--bg3);
+    color: var(--bg3);
+    font-weight: bold;
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    }
+    .nbrADM{
+        color: #000000;
+    font-weight: bold; 
+    float: left;
+    background: var(--bg3);
+    outline-offset: -10px;
+    outline: 1px solid black;
+    padding: 15px;
+    margin-right: 10px;  
+    font-size: 16px;
+    }
+    .titreADM{    
+        position: absolute;
+    color: var(--bg3);
+    z-index: 200;
+    background: rgb(0, 0, 0);
+    padding: 25px;
+    box-shadow: 0 0 10px #000000;
+    margin: 0 auto;
+    margin-top: 70px;
+    font-weight: bold;
+    font-size: 20px;
+    text-transform: uppercase;
+    outline-offset: -15px;
+    outline: 1px solid var(--bg3);
+    }
+    .red{
+        width: 50px; 
+        height: 50px;
+        border-top: 2px solid var(--bg3);
+        border-left: 2px solid var(--bg3);
+        position: absolute;
+        z-index: 300;
+        margin-top: 20px;
+        margin-left: -440px;
+    }
+    .red1{
+        width: 50px; 
+        height: 50px;
+        border-bottom: 2px solid var(--bg3);
+        border-right: 2px solid var(--bg3);
+        position: absolute;
+        z-index: 300;
+        margin-top: 120px;
+        margin-left: 440px;
+    }
+    .titreADMout{
+        width: 540px;
+        display: flex; 
+        align-content: center; 
+        justify-content: center; 
+        flex-direction: row 
+    }
+    .txtADM u{text-decoration: none;
+        border-bottom: 3px solid var(--bg3);
+    }
+    .txtADM b{
+        color: var(--bg3);
+        font-weight: bold;
+    }
+    .txtADM i{
+        color: var(--bg-color);
+    }
+
+
+    /************* PRESENTATION NEW ************/
+
+    .fullPDF{
+        margin: 0 auto;
+        padding: 0 auto;
+        }
+        .bgPDF{
+        width:800px;
+        height: 460px;
+        background: url('https://i.imgur.com/NHTO9LF.png');
+        }
+        .pseudoPDF{
+        width: 425px;
+        background: none;
+        padding: 20px;
+        margin-left:10px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        margin-top: -180px;
+        vertical-align: middle;
+        }
+        .quotePDF{
+        font-size: 14px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        text-transform: lowercase;
+        }
+        .infosPDF{
+        padding: 20px;
+        width:250px;
+        text-align: justify;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        display: inline-block;
+        height: 420px;
+        overflow: hidden;
+        }
+        .ttlePDF{
+        width: 250px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        display:block;
+        position: relative;
+        z-index: 100;
+        }
+        .ttle1PDF{
+        width: 200px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        display:block;
+        margin-top:10px;
+        position: relative;
+        z-index: 100;
+        }
+        .ttle2PDF{
+        width: 200px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        display:block;
+        margin-top:10px;
+        position: relative;
+        z-index: 100;
+        }
+        .infosblocPDF{
+        margin-top: 20px;
+        height: 335px;
+        overflow: auto;
+        padding-right: 10px;
+        }
+        .separationPDF{
+            width: 800px;
+            height: 50px;
+            margin-top:-53px;
+            position:relative;
+            z-index:100;
+            background: rgb(57,57,57);
+        background: linear-gradient(0deg, rgba(57,57,57,1) 0%, rgba(57,57,57,0) 100%);
+        }
+        .bloc1PDF{
+            width:800px;
+            height: 240px;
+            background: rgb(57,57,57);
+            margin-top: -10px;
+        }
+        .physiquePDF{
+            width: 400px;
+            background: none;
+            height: 100px;
+            padding: 20px;
+            margin-top: 20px;
+            margin-left: 20px;
+            color: white;
+            overflow: auto;
+            text-align: justify;
+            display:inline-block;
+            vertical-align: top;
+        }
+        .icnPHYSPDF{
+            display:inline-block;
+            margin-top: -35px;
+            margin-left: 60px;
+            border-radius: 250px;
+            border: 5px solid black;
+        }
+        .separationPDF1{
+            width: 800px;
+            height: 50px;
+            margin-top:-0px;
+            position:relative;
+            z-index:100;
+            background: rgb(57,57,57);
+        background: linear-gradient(180deg, rgba(57,57,57,1) 0%, rgba(57,57,57,0) 100%);
+        }
+        .bloc2PDF{
+            padding: 0px;
+            width: 800px;
+            background:#1c1c1c;
+            color: white;
+            margin-top: -50px;
+            height: 260px;
+            display: inline-block;
+        }
+        .mentalPDF{
+            margin-top: 20px;
+            margin-left:20px;
+            width: 400px;
+            text-align:justify;
+            padding:20px;
+            height: 100px;
+            overflow: auto;
+            display: inline-block;
+            vertical-align: top;
+        }
+        .funPDF{
+        padding: 20px;
+        width:250px;
+        text-align: justify;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        display: inline-block;
+        height: 215px;
+        overflow: hidden;
+        margin-left: 20px;
+        margin-top: -55px
+        }
+        .funfactPDF{
+          margin-top:20px; 
+          height:140px;
+          padding-right: 10px;
+          overflow: auto;  
+        }
+        .bloc3PDF{
+            background: rgb(57,57,57);
+            margin-top: -10px;
+        }
+        .histoirePDF{
+         color: white;
+         padding: 40px; 
+         text-align: justify;
+        }
+        .hrpPDF{
+         width: 800px;
+         height: 130px;
+         background: #1c1c1c;  
+         margin-top: -50px 
+        }
+        .iconhrpPDF{
+            position:relative;
+            z-index: 100;
+            margin-left: 40px;
+            display: inline-block;
+            vertical-align: top;
+        }
+        .hrptxtPDF{
+            color: white;
+            text-align:justify;
+            display: inline-block;
+            width: 600px;
+            vertical-align: top;
+        }
+        .hrpinfoPDF{padding-left: 20px; margin-top:10px;
+        height: 50px; overflow: auto; padding-right: 10px;}
+
+
+        /*****PrezNEW****/
+.przBOXfull .przBOX1, .przBOXfull .przBOX2, .przBOXfull .przBOX3, .przBOXfull .przBOX4, .przBOXfull .przPJ {
+    margin: 0 auto;box-sizing: border-box;
+} 
+
+.przBOX1{
+width: 640px; height: 350px; border-left: 40px solid #201d2a; background: #201d2a; text-align: justify;	
+}
+.przBOX1img{
+border-left: 40px solid #44375c;display: inline-block;	
+}
+.przInside1{
+width: 300px; background: #201d2a; display: inline-block; vertical-align: top; height: 305px; padding:20px;	
+}
+.przQuote{
+border-bottom: 4px solid #706d7d; height: 80px; font-size: 26px; font-family: arial; padding: 10px; padding-right: 20px; text-align: right; color: #706d7d; margin-right: -20px!important; overflow: hidden; width: 350px; line-height: 28px; vertical-align: bottom;
+}
+.infopad{
+padding: 20px;	
+}
+.przInfo{
+margin-top: 20px; padding-right: 10px; height: 105px; overflow: auto;	
+}
+.przPseudo{
+background: #706d7d; height: 31px; font-size: 36px; font-family: arial; padding: 10px; padding-right: 20px; text-align: right; color: #201d2a; margin-left: -50px!important; overflow: hidden; width: 410px; line-height: 28px; vertical-align: bottom; margin-top: 10px;	
+}
+.przBOX2{
+width: 640px; background: #44375c; color: #706d7d; text-align: justify;	
+}
+.przHist{
+border-bottom: 4px solid #201d2a; height: 50px; font-size: 36px; font-family: arial; padding: 10px; padding-right: 20px; text-align: left; color: #201d2a; margin-right: -20px!important; overflow: hidden; width: 350px; line-height: 28px; vertical-align: bottom;	
+}
+.przHistInt{
+border-left: 40px solid #201d2a; padding: 40px;	
+}
+.przBOX3{
+width: 640px; background: #201d2a; color: #706d7d; text-align: justify;	
+}
+.przMent{
+border-bottom: 4px solid #44375c; height: 50px; font-size: 36px; font-family: arial; padding: 10px; padding-right: 20px; text-align: left; color: #44375c; margin-right: -20px!important; overflow: hidden; width: 560px; line-height: 28px; vertical-align: bottom; text-align: right; margin-left: 40px;	
+}
+.przMentInt{
+padding: 40px;	
+}
+.przMentInside{
+display:inline-block; height: 250px; overflow: auto; padding-right: 10px; width: 320px;	
+}
+.przBOX3img{
+display: inline-block; margin-left: 20px;	
+}
+.przBOX4{
+width: 640px; background: #44375c; color: #706d7d; text-align: justify;	
+}
+.przPhysInt{
+padding: 40px; padding-top: 0px; border-right: 40px solid #201d2a	
+}
+.przPhys{
+border-bottom: 4px solid #201d2a; height: 50px; font-size: 36px; font-family: arial; padding: 10px; padding-right: 20px; text-align: left; color: var(--color3); overflow: hidden; width: 520px; line-height: 28px; vertical-align: bottom; text-align: left; margin-left: -40px; padding-left: 40px; margin-bottom: 40px;	
+}
+.przBOX4img{
+display: inline-block; margin-right: 20px;	
+}
+.przPhysInside{
+display:inline-block; height: 250px; overflow: auto; padding-right: 10px; width: 280px;
+}
+.przPJ{
+background: #201d2a; color: #706d7d; padding: 40px; width: 640px;	
+}
+.przPJint{
+height: 94px; overflow: auto; width: 400px; padding-left: 10px; display: inline-block; text-align: justify; padding-right: 10px;	
+}
+.przPJimg{
+display: inline-block; margin-left: 20px;	
+}
+
+/**************postadminOLD*****************/
+
+.bloctexte1{
+    width: 340px;
+     background: white;
+   text-align: justify;
+     padding:60px;
+     line-height: 12px;
+     font-size: 12px;
+     background: #d5d5d5;
+     color: #171717;
+   }
+   .bloctexte2{
+    width: 500px;
+   text-align: justify;
+     padding:15px;
+     line-height: 12px;
+     font-size: 12px;
+     background: #aaaaaa;
+     color: #232323;
+   }
+   .bloctexte3{font-size:11px; line-height:11px;
+    width: 500px;
+     background: #d5d5d5;
+   }
+   .bloctexte{
+    width: 500px;
+   text-align: justify;
+     padding:10px;
+   }
+   
+   .ssTLT{
+   border-bottom: 1px dotted #232323;  
+     width: 100%; 
+     font-weight: bold;
+     color: black;
+     padding-bottom: 5px;
+   }
+   .ssTLT span{
+     font-weight: normal;
+   }
+   
+   .iconTTL{
+    width: 115px;
+     border: 5px solid #d5d5d5;
+     right: 0px;
+   }
+   
+   .Titre3B{
+     height: auto;
+     Width: 340px;
+     text-align: left;
+     background: #201d2a;
+     font-size: 34px;
+   font-family: 'Big Shoulders Text'; 
+     text-transform:uppercase;
+     padding: 60px;
+     color: white;
+     line-height: 34px;
+     margin-bottom: 0px;
+     padding-top: 30px;
+     padding-bottom: 30px;
+   }
+   
+   .Titre2B{
+     background: url('https://zupimages.net/up/20/13/rbyx.png'); 
+     border: none;
+     height: 22px;
+     Width: 800px;
+     font-size: 24px;
+     font-family: verdana;
+     padding: 10px;
+     color: white;
+     margin-bottom: 5px;
+   }
+   
+   
+   .titreZ1{
+     margin-right: 10px;
+     line-height: 38px;
+     width: 200px; 
+     font-size: 34px;
+   font-family: 'Big Shoulders Text'; 
+     text-transform:uppercase;
+   }
+   .titreZ2{
+     color: var(--color10);
+     margin-right: 10px;
+     line-height: 38px;
+     width: 850px; 
+     font-size: 40px;
+     text-align: center;
+     font-weight: bold;
+   font-family: 'Big Shoulders Text'; 
+     text-transform:uppercase;
+   }
+   .titreZ3{
+   font-size: 18px;  
+   font-family: 'Big Shoulders Text';
+     line-height: 27px;
+     color: #171717;
+   }
+   .titreZ4{
+   height: 50px;
+   overflow: auto;
+   background: #d5d5d5;
+   opacity: 0.5;
+   font-size: 12px;
+     text-transform: none;
+     line-height: 13px;
+     font-family: arial;
+   color: #706d7d;
+     padding: 5px;
+     text-align: justify;
+   }
+   .blocPREZ2{
+   width: 245px;
+     background: #d5d5d5;
+     height: 180px; 
+     line-height: 12px;
+     font-family: 'arial';
+     font-size: 12px;
+     text-align: justify;
+     overflow: auto;
+     padding: 10px;
+     color: grey;
+     padding-right: 15px;
+     margin-left: -100px; position: relative;
+     color: #171717;
+   }
+   .blocTRI{
+   width: 0; position: relative;
+   height: 0; margin-left: -189px; z-index: 3 !important;
+   border-style: solid; 
+   border-width: 0 0 200px 100px;
+   border-color: transparent transparent #d5d5d5 transparent;  
+   }
+   .blocPREZ3{
+   width: 247px;
+     background: #d5d5d5;
+     height: 180px; 
+     line-height: 12px;
+     font-family: 'arial';
+     font-size: 12px;
+     text-align: justify;
+     overflow: auto;
+     padding: 10px;
+     color: grey;
+     padding-right: 15px; position: relative;
+     color: #171717;
+   }
+   .blocTRI1{
+   width: 0; position: relative;
+   height: 0; z-index: 3 !important;
+   border-style: solid; 
+   border-width: 100px 0 200px 0px;
+   border-color: transparent transparent #d5d5d5 transparent;  
+   }
+   .libre{
+   color: #92a491;  
+   }
+   .pris{
+   color: #a49191;  
+   }
+   .wonderland{
+   background:#65161c; 
+      background-color: #65161c;   
+   }
+   .wonderland a{
+   color: white;    
+   }
+   .memeland{
+   background:#536D87;
+      background-color: #536D87;    
+   }
+   .memeland a{
+   color: white;    
+   }
+   .wonderland a{
+   color: white;    
+   }
+   .lostland{
+   background:#7A7A7A;
+      background-color: #7A7A7A; 
+   }
+   .lostland a{
+   color: white;    
+   }
+   .ambulant{
+     background: #6a348f;
+      background-color: #6a348f;
+   }
+   .vallhaland{
+    background: #b98140;;
+     background-color: #b98140;;
+  }
+  .vallhaland a{
+    color: white; 
+   }
+   .ambulant a{
+    color: white; 
+   }
+   .pnj1{
+     background: #62375F;
+      background-color: #62375F;
+     }
+   .pnj a{
+   color: white;    
+   }
+   .pnjtxt{
+    color: #62375F;
+     }
+   .wonderlandtxt{
+   color:#65161c;    
+   }
+   .memelandtxt{
+   color:#536D87;    
+   }
+   .lostlandtxt{
+   color:#7A7A7A;  
+   }
+   .ambulanttxt{
+   color: #6a348f;
+   }
+   .vallhalandtxt{
+    color: #b98140;
+    }
+   .CadrePrésentation{
+    width: 347px;
+     padding: 10px;
+     background: #E9E9E9;
+     overflow: auto;
+     height: 172px;
+     margin-left: 5px;
+   }
+   
+   .CadrePRésentationIntérieur{
+     border: 1px solid white; color: black;
+   }
+   .CadreCaractèreIntérieur{
+     border: 1px solid white; color: black;
+   }
+   .BlocLienIntérieur{
+     border: 1px solid white; color: black;
+   }
+   
+   .CadreCaractère{
+     width: 330px;
+     padding: 10px;
+     background: #E9E9E9;
+     overflow: auto; 
+     height: 205px;
+     margin-left: 5px;
+   }
+   
+   .BlocLien{
+    width: 350px;
+       background: #E9E9E9;
+     overflow: Auto;
+     height: 200px;
+     padding: 10px;
+   }
+   
+   /*******OLDPREZ*****/
+   
+   .CadrePRésentationIntérieur{
+     border: 1px solid white; color: black;
+   }
+   .CadreCaractèreIntérieur{
+     border: 1px solid white; color: black;
+   }
+   .BlocLienIntérieur{
+     border: 1px solid white; color: black;
+   }
+   
+   .CadreCaractère{
+     width: 330px;
+     padding: 10px;
+     background: #E9E9E9;
+     overflow: auto; 
+     height: 205px;
+     margin-left: 5px;
+   }
+   
+   .BlocLien{
+    width: 350px;
+       background: #E9E9E9;
+     overflow: Auto;
+     height: 200px;
+     padding: 10px;
+   }
+   .blocprez{
+    font-size: 9px; 
+     width: 375px; 
+     height: 160px; 
+     line-height: 10px; 
+     overflow-y: auto; 
+     overflow-x: hidden; 
+     margin-left: 10px; 
+     margin-top: 7px; 
+     padding: 5px; 
+     padding-top: 0px; 
+     padding-bottom: 0px; 
+     text-align: left; 
+   }
+   
+   .titreprez{
+    background: black;
+     color: #C4BBC6;
+     font-size: 20px;
+     height: 40px;
+     padding: 5px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     width: 385px;
+     overflow: hidden;
+     text-align: center;
+     vertical-align: center;
+     font-family: oswald;
+     margin-left: 0px;
+   }
+   
+   .titreprez2{
+    background: black;
+     color: #ccbc89;
+     font-size: 20px;
+     height: 40px;
+     padding: 5px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     width: 385px;
+     overflow: hidden;
+     text-align: center;
+     valign: center;
+     font-family: oswald;
+     margin-left: 0px;
+   }
+   
+   .presentation{background: black;
+     color: #ccbc89;
+     font-size: 20px;
+     height: 40px;
+     padding: 5px;
+     padding-top: 10px;
+     width: 510px;
+     overflow: hidden;
+     text-align: center;
+     valign: center;
+     font-family: oswald;
+   }
+   
+   
+   .cadredroite{
+     border: 4px solid #0a0e30;
+     padding: 5px;
+     width: 298px; 
+     height: 326px;
+     overflow: auto;
+     background: #0c0b1b;
+     color: #d0d0d0;
+     text-align: justify;
+   }
+   .cate
+   {
+     width: 530px;
+     height: 241px;
+     overflow: hidden;
+     border: 0px solid black;
+     background: #ffffff;
+   }
+   .cate_description
+   {
+     position: relative;
+     z-index: 1;
+     width: 520px;
+     height: 231px;
+     margin-left: -0px;
+     margin-top: -240px;
+     text-align: left;
+     font-size: 10px;
+     color: #f8ca70;
+     padding: 5px;
+     overflow: auto; 
+     text-align: justify;
+     
+   overflow-x: hidden;
+   }
+   
+   .cate_img
+   {
+     position: relative;
+     z-index: 2;
+     width: 530px;
+     height: 241px;
+       transform: all;
+   -moz-transform: all;
+   -o-transform: all;
+   -htm-transform: all;
+   -webkit-transform: all;
+   transition: 1s;
+   -moz-transition: 1s;
+   -o-transition: 1s;
+   -htm-transition: 1s;
+   -webkit-transition: 1s;
+     margin-top: -0px;
+   }
+   .cate:hover .cate_img
+   {
+   margin-left: -530px;
+   transform: all;
+   -moz-transform: all;
+   -o-transform: all;
+   -htm-transform: all;
+   -webkit-transform: all;
+   transition: 1s;
+   -moz-transition: 1s;
+   -o-transition: 1s;
+   -htm-transition: 1s;
+   -webkit-transition: 1s;
+     opacity: 0.15;
+       filter: alpha(opacity=15); /* For IE8 and earlier */
+   }
+
+   a.imginfo {
+    position: relative;
+    color: #9c3976;
+    text-align: center;
+    font-size: 12px;
+    }
+    
+    a.imginfo span {
+    display: none;
+    -moz-border-radius: 0px 5px 0px 5px;
+    -webkit-border-radius: 0px 5px 0px 5px;
+    border-radius: 0px 5px 0px 5px;
+    }
+    
+    a.imginfo hover {
+    background: none;
+    z-index: 700;
+    }
+    
+    a.imginfo:hover span {
+    margin-top: 0px;
+    display: block;
+    position: absolute;
+     z-index:800;
+    overflow: hidden !important;
+    white-space: normal;
+    text-align: center;
+    text-decoration: none !important;
+    width: 350px;
+    background: #728459;
+    padding: 0px;
+    border: 2px solid #222120;
+    }
+
+.TW:hover{
+filter: blur(0px);
+transition: all 0.6s ease;
+}
+.TW{
+filter: blur(2px);
+transition: all 0.6s ease;
+}
+
+  .blocLKStotal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+      margin-top: 0px;
+      padding-top: 0px;
+    }
+    .blocLKS2 {
+    background: #313131;
+    border: 5px solid #111;
+    color: #eee;
+    margin: 10px 0 0;
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    }
+    .bodyLKS {
+    position: relative;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    }
+    .avaLKS {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    background-position: center;
+    background-size: 250px;
+    transition: all 0.6s ease;
+    }
+    .descLKS1 {
+    background: #111;
+    border: 20px solid transparent;
+    padding-right: 5px;
+    overflow: auto;
+    text-align: justify;
+    font-family: arial;
+    font-size: 10px;
+    width: calc(100% - 45px);
+    height: 150px;
+    }
+    .infoLKS1 {
+    background: rgba(0,0,0,.8);
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid #000;
+    width: calc(100% - 12px);
+    padding: 5px;
+    text-align: center !important;
+    }
+    .infoLKS1 span{font-size: 11px;
+    color: grey;
+    text-align: center !important;
+    }
+    .infoLKS1 a{
+    color: #fff;
+    }
+    .hideLKS {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.5s ease;
+    }
+    .bodyLKS:hover .hideLKS:hover {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 1;
+    transform: scale(1);
+    transition: all 0.5s ease;
+    }
+    .blocLKS2:hover .avaLKS{
+    transform: scale(1.3);
+    filter: grayscale(.8) blur(2px);
+    }
+    .avaLKS:hover {
+    transform: scale(1.3);
+    filter: grayscale(.8) blur(2px);
+    }
+    .nameLKS {
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    font-family: arial;
+    font-size: 14px;
+    letter-spacing: 2px;
+    overflow: hidden;
+    text-transform: uppercase;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+    border-bottom: 5px solid #111;
+    text-shadow: -1px -1px 0 #222, 1px -1px 0 #222, -1px 1px 0 #222, 1px 1px 0 #222;
+    }
+
+
+    .fullRS4{margin:0 auto;width:800px;}.introRS4{width:800px; background:#000000; color: grey; overflow: hidden;} .headRS4{ width: 800px; height: 400px; -webkit-border-radius: 500px / 200px; -moz-border-radius: 500px / 200px; border-radius: 500px / 200px; margin-top: -250px; filter: saturate(0); background-size: 100%!important; position: relative; z-index: 1;}.headerRS4{width: 800px; margin: 0 auto; margin-top: -140px; position: relative; z-index: 4; text-align: center;}.pseudoRS4{font-family: 'Sassy Frass', cursive; font-size: 50px; text-shadow: 0px 0px 5px #000000,0px 0px 5px #000000,0px 0px 5px #000000; color: white;}.quoteRS4{background: rgba(0,0,0, 0.85); margin: 0 auto; padding: 10px; min-width: 200px; text-align: center;}.iconRS4{width: 100px; border: 10px solid #000000; border-radius: 100px; margin-top: 20px;}.bloc1RS4{width: 800px;}.row1RS4{display: inline-block; background: #343434; padding: 20px; border-radius: 0 10px 10px 0; width: 200px;}.row1RS4ins{overflow: auto; height: 200px;vertical-align: top;}.row2RS4{display: inline-block; margin-left: 20px; padding-right: 20px; height: 240px; width: 520px; vertical-align: top;}.resumRS4{height: 200px; overflow: auto; margin-top: 20px; padding-right: 10px;}.ttlRS4{background: #343434; padding: 40px; text-align: center;}.rowIMGRS4{filter: saturate(0); width: 400px; height: 400px; display: inline-block;}.rowIMGblocRS4{width: 360px; height: 360px; overflow: auto; padding: 20px; display: inline-block;}.blocRPRS4{height: 400px; width: 800px; overflow: hidden;}.bgRS4{background: url('https://i.imgur.com/WwMWZB4.png'); filter: blur(7px); height: 500px; width: 900px; overflow: hidden; margin-left: -50px; margin-top: -50px; position: relative; z-index: 1;}.blocRPsRS4{width: 700px; height: 300px; background: black; padding: 20px; overflow: auto; margin-top: -370px; margin-left: 30px; position: relative; z-index: 4;}
+[data-theme="light"] {
+	--dark1: #171717;
+	--dark2: #272727;
+	--dark3: #373737;
+	--dark4: #202020;
+    --light: #d22525;
+    --light-color1: #140f0f;
+    --light-blend: darken;
+    --text-on-light: #000;
+    --light-bg: #090108;
+    --light-background: var(--light);
+    --light-bg2: #401a1f;
+    --light-bg3: #65161c;
+    --desc-light: rgba(65, 27, 32, 0.8);
+    --desc1-light: rgba(65, 27, 32, 1);
+    --desc2-light: rgba(126, 0, 0, 0.85);
+    --shad-light: #d22525;
+    --bann-light: url("https://i.imgur.com/0Tgd4xq.png");
+    --dark: #5daef3;
+    --dark-color1: #0b051e;
+    --dark-blend: multiply;
+    --dark-background: var(--dark);
+    --text-on-dark: #fff;
+    --dark-bg: #140640;
+    --dark-bg2: #223766;
+    --desc-dark: rgba(27, 32, 65, 0.8);
+    --desc1-dark: rgba(27, 32, 65, 1);
+    --desc2-dark: rgba(14, 38, 62, 0.85);
+    --shad-dark:  #5daef3;
+    --dark-bg3: #0d1a3e;
+    --bann-dark: url("https://i.imgur.com/qnLgq3V.png");
+    --listsujback: rgba(32, 29, 29, 0.72);
+    --listposteurback: #87212b;
+    --listtopictitle: #b33441;
+    /* Theme Colors */
+    --pink: #a676f3;
+    --pink-color1: #0b060e;
+    --pink-blend: multiply;
+    --pink-background: var(--pink);
+    --text-on-pink: #fff;
+    --pink-bg: #130d1c;
+    --pink-bg2: #2d1b44;
+    --desc-pink: rgba(24, 19, 40, 0.8);
+    --desc1-pink: rgba(24, 19, 40, 1);
+    --desc2-pink: rgba(37, 14, 72, 0.85);
+    --shad-pink:  #a676f3;
+    --pink-bg3: #4a2d70;
+    --bann-pink: url("https://i.imgur.com/RyrYWce.png");
+    --blue: #bf3e00;
+    --blue-color1: #560707;
+    --blue-blend: screen;
+    --darker-blue: var(--blue);
+    --blue-background: var(--blue);
+    --text-on-blue: #fff;
+    --blue-bg: #f0dac0;
+    --blue-bg2: #6c0303;
+    --desc-blue: rgba(114, 14, 14, 0.8);
+    --desc1-blue: rgba(108, 7, 7, 1);
+    --desc2-blue: rgba(135, 26, 26, 0.85);
+    --shad-blue: #bf3e00;
+    --blue-bg3: #90240e;
+    --bann-blue: url("https://i.imgur.com/Mt3d1xh.png");
+    --yellow: #dbdbdb;
+    --yellow-color1: #040304;
+    --yellow-blend: darken;
+    --darker-yellow: var(--yellow);
+    --yellow-background: var(--yellow);
+    --text-on-yellow: #000;
+    --yellow-bg: #cfcfcf;
+    --yellow-bg2: #585460;
+    --desc-yellow: rgba(24, 24, 24, 0.8);
+    --desc1-yellow: rgba(24, 24, 24, 1);
+    --desc2-yellow: rgba(24, 24, 24, 0.85);
+    --shad-yellow: rgba(90, 90, 90, 1);
+    --yellow-bg3: #2d2a30;
+    --bann-yellow: url("https://i.imgur.com/GlZOORV.png");
+    /* default styles */
+    --bg-color: var(--light-background);
+    --text-color: var(--text-on-light);
+    --color1: var(--light-color1);
+    --blend: var(--light-blend);
+    --bann: var(--bann-light);
+    --bgdesc: var(--desc-light);
+    --bgdesc1: var(--desc1-light);
+    --bgdesc2: var(--desc2-light);
+    --shad: var(--shad-light);
+    --quinze-color: #aaaaaa;
+}
+
+[data-theme="pink"] {
+    --bg-color: var(--pink-background);
+    --text-color: var(--text-on-pink);
+    --color1: var(--pink-color1);
+    --blend: var(--pink-blend);
+    --bg: var(--pink-bg);
+    --bg2: var(--pink-bg2);
+    --bann: var(--bann-pink);
+    --bgdesc: var(--desc-pink);
+    --bgdesc1: var(--desc1-pink);
+    --bgdesc2: var(--desc2-pink);
+    --shad: var(--shad-pink);
+    --bg3: var(--pink-bg3);
+    --listsujback: rgba(32, 29, 29, 0.72);
+    --listposteurback: #604287;
+    --listtopictitle: #a378db;
+}
+
+[data-theme="blue"] {
+    --bg-color: var(--blue-background);
+    --text-color: var(--text-on-blue);
+    --color1: var(--blue-color1);
+    --blend: var(--blue-blend);
+    --bg: var(--blue-bg);
+    --bg2: var(--blue-bg2);
+    --bann: var(--bann-blue);
+    --bgdesc: var(--desc-blue);
+    --bgdesc1: var(--desc1-blue);
+    --bgdesc2: var(--desc2-blue);
+    --shad: var(--shad-blue);
+    --bg3: var(--blue-bg3);
+    --listsujback: #CD783C;
+    --listposteurback:#BD5E26;
+    --listtopictitle: #912d2d;
+}
+
+[data-theme="dark"] {
+    --bg-color: var(--dark-background);
+    --text-color: var(--text-on-dark);
+    --color1: var(--dark-color1);
+    --blend: var(--dark-blend);
+    --bg: var(--dark-bg);
+    --bg2: var(--dark-bg2);
+    --bann: var(--bann-dark);
+    --bgdesc: var(--desc-dark);
+    --bgdesc1: var(--desc1-dark);
+    --bgdesc2: var(--desc2-dark);
+    --shad: var(--shad-dark);
+    --bg3: var(--dark-bg3);
+    --listsujback: rgba(32, 29, 29, 0.72);
+    --listposteurback: #364f89;
+    --listtopictitle: #6884c7;
+}
+
+[data-theme="yellow"] {
+    --bg-color: var(--yellow-background);
+    --text-color: var(--text-on-yellow);
+    --color1: var(--yellow-color1);
+    --blend: var(--yellow-blend);
+    --bg: var(--yellow-bg);
+    --bg2: var(--yellow-bg2);
+    --bann: var(--bann-yellow);
+    --bgdesc: var(--desc-yellow);
+    --bgdesc1: var(--desc1-yellow);
+    --bgdesc2: var(--desc2-yellow);
+    --shad: var(--shad-yellow);
+    --bg3: var(--yellow-bg3);
+    --listsujback: #2D2A30;
+    --listposteurback: #1d1920;
+    --listtopictitle: #a7a1b3;
+}
+
+
+/**************CATADMIN*****************/
+
+.forum-perso-link[href^="/f1-"]+.blocFO {
+    width: 400px;
+    height: 447px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 400px;
+    height: 317px;
+    background: var(--bg-color);
+    mix-blend-mode: var(--blend);
+    z-index: 60;
+    position: absolute;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .blocleft {
+    width: 360px;
+    height: 277px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    margin-top: 0px;
+    z-index: 90;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .lstMSG {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .forumlink {
+    width: 417px!important;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+    max-width: initial;
+}
+
+.forum-perso-link[href^="/f1-"] + .blocFO .forumlink a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    max-width: initial;
+    padding: 0px;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .lstSJT {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .blocmid {
+    background: var(--bgdesc1);
+    width: 305px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 90px;
+    overflow: hidden;
+    padding-left: 75px;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .iconMSG {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .descFO {
+    height: 90px;
+    padding-right: 0px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+    margin-left: 20px;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .descFO p {
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .descFO img {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .nbrMSG {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .nbrSJT {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .blocright {
+    display: none;
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .lastavaFO {
+    display: none;
+
+}
+
+.forum-perso-link[href^="/f1-"]+.blocFO .ttlFO {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 10px;
+    letter-spacing: 3px;
+}
+
+.forum-perso-link[href^="/f1-"] +.blocFO .ttlFO:after {
+    display: block;
+    content: 'Encyclopédie';
+        -webkit-text-stroke: 1px rgb(225,225,225,61%);
+    position: absolute;
+    top: 16px;
+    z-index: 1;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+    
+}
+
+.forum-perso-link[href^="/f1-"] + .blocFO span.forumlink {
+    transform: rotate(-90deg);
+    display: block;
+    position: relative;
+    top: 160px;
+    left: -184px;
+}
+
+/***PREZ**/
+
+.forum-perso-link[href^="/f4-"]+.blocFO {
+    width: 600px;
+    height: 150px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    margin-left: -5px;
+    vertical-align: top;
+    float: right;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 600px;
+    height: 185px;
+    background: var(--bg-color);
+    mix-blend-mode: var(--blend);
+    z-index: 60;
+    position: absolute;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .blocleft {
+    width: 560px;
+    height: 140px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    margin-top: 0px;
+    z-index: 90;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .forumlink {
+    width: 350px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+    display: block;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .blocmid {
+    background: none;
+    width: 560px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 45px;
+    overflow: hidden;
+    padding-left: 20px;
+    margin-top: -80px;
+    z-index: 110;
+    Position: relative;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 50px;
+    height: 50px;
+    overflow: hidden;
+    border: 7px solid black;
+    margin-left: 495px;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .lastavaFO img {
+    height: 70px !important;
+    margin-left: 0px;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .blocright {
+    display: none;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .descFO {
+    display: none;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 250px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -65px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    width: 250px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: white;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f4-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 535px;
+    margin-top: 32px;
+    vertical-align: bottom;
+}
+
+/***FORUM**/
+
+.forum-perso-link[href^="/f5-"]+.blocFO {
+    width: 300px;
+    height: 261px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    margin-left: 400px;
+    vertical-align: top;
+    float: left;
+    margin-top: -262px;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 300px;
+    height: 262px;
+    background: var(--bgdesc2);
+    /* mix-blend-mode: var(--blend); */
+    z-index: 60;
+    position: absolute;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .blocleft {
+    width: 300px;
+    height: 140px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    margin-top: 0;
+    z-index: 90;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .forumlink {
+    max-width: 200px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .blocmid {
+    background: none;
+    width: 259px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 121px;
+    overflow: hidden;
+    padding-left: 20px;
+    margin-top: -80px;
+    z-index: 110;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 35px;
+    height: 35px;
+    overflow: hidden;
+    border: 7px solid #000;
+    margin-left: 210px;
+    margin-top: 0px;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .lastavaFO img {
+    height: 35px !important;
+    margin-left: 0px;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .blocright {
+    display: none;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .descFO {
+    height: 77px;
+    padding-right: 10px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 185px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -49px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    max-width: 265px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: #fff;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 175px;
+    margin-top: -55px;
+    vertical-align: bottom;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .nbrMSG {
+    background: var(--color1);
+    color: #fff;
+    margin-top: 12px;
+    display: inline-block;
+    width: 104px;
+    padding: 9px;
+    margin-right: 0px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f5-"]+.blocFO .nbrSJT {
+    margin-left: 14px;
+}
+
+/***JOURNAL**/
+
+.forum-perso-link[href^="/f78-"]+.blocFO {
+    width: 300px;
+    height: 261px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    margin-left: 700px;
+    vertical-align: top;
+    float: left;
+    margin-top: -262px;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 300px;
+    height: 262px;
+    background: var(--bgdesc2);
+    /* mix-blend-mode: var(--blend); */
+    z-index: 60;
+    position: absolute;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .blocleft {
+    width: 260px;
+    height: 140px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    margin-top: 0;
+    z-index: 90;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .forumlink {
+    max-width: 255px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .blocmid {
+    background: none;
+    width: 260px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 121px;
+    overflow: hidden;
+    padding-left: 20px;
+    margin-top: -80px;
+    z-index: 110;
+    position: relative;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 35px;
+    height: 35px;
+    overflow: hidden;
+    border: 7px solid #000;
+    margin-left: 210px;
+    margin-top: 0px;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .lastavaFO img {
+    height: 35px !important;
+    margin-left: 0px;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .blocright {
+    display: none;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .descFO {
+    height: 77px;
+    padding-right: 10px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 185px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -49px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    max-width: 255px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: #fff;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 178px;
+    margin-top: -55px;
+    vertical-align: bottom;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .nbrMSG {
+    background: var(--color1);
+    color: #fff;
+    margin-top: 12px;
+    display: inline-block;
+    width: 105px;
+    padding: 9px;
+    margin-right: 0px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f78-"]+.blocFO .nbrSJT {
+    margin-left: 14px;
+}
+
+/***HRP**/
+
+.forum-perso-link[href^="/f12-"]+.blocFO {
+    width: 333px;
+    height: 455px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    display: inline-block;
+    margin-left: 0px;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 333px;
+    height: 455px;
+    position: absolute;
+    background: var(--bg-color);
+    mix-blend-mode: var(--blend);
+    z-index: 2;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .blocleft {
+    width: 450px;
+    height: 86px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .forumlink {
+    max-width: 200px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .blocmid {
+    background: var(--bgdesc);
+    width: 293px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 188px;
+    overflow: hidden;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 45px;
+    height: 45px;
+    overflow: hidden;
+    border: 7px solid #000;
+    margin-left: 235px;
+    margin-top: 0;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .lastavaFO img {
+    height: 45px !important;
+    margin-left: 0px;
+    width: auto;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .blocright {
+    display: inline-block;
+    width: 292px;
+    vertical-align: top;
+    text-transform: uppercase;
+    overflow: hidden;
+    padding-right: 0;
+    position: relative;
+    z-index: 4;
+    height: 61px;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .ssFOFObloc {
+    height: 62px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    margin: 0 auto;
+    margin-left: -3px;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .ssFOFO a {
+    background: var(--color1);
+    color: #fff;
+    padding: 5px;
+    margin-bottom: 14px;
+    display: block;
+    width: 286px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .descFO {
+    height: 145px;
+    padding-right: 10px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 210px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -60px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    max-width: 250px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: #fff;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 272px;
+    margin-top: -23px;
+    vertical-align: bottom;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .nbrMSG {
+    background: var(--color1);
+    color: #fff;
+    margin-top: 12px;
+    display: inline-block;
+    width: 121px;
+    padding: 9px;
+    margin-right: 0px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f12-"]+.blocFO .nbrSJT {
+    margin-left: 14px;
+}
+
+/***HRP1**/
+
+.forum-perso-link[href^="/f13-"]+.blocFO {
+    width: 333px;
+    height: 455px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    display: inline-block;
+    margin-left: -4px;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 333px;
+    height: 455px;
+    position: absolute;
+    background: var(--bg-color);
+    mix-blend-mode: var(--blend);
+    z-index: 2;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .blocleft {
+    width: 450px;
+    height: 86px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .forumlink {
+    max-width: 200px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .blocmid {
+    background: var(--bgdesc);
+    width: 293px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 188px;
+    overflow: hidden;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 45px;
+    height: 45px;
+    overflow: hidden;
+    border: 7px solid #000;
+    margin-left: 235px;
+    margin-top: 0;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .lastavaFO img {
+    height: 45px !important;
+    margin-left: 0px;
+    width: auto;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .blocright {
+    display: inline-block;
+    width: 292px;
+    vertical-align: top;
+    text-transform: uppercase;
+    overflow: hidden;
+    padding-right: 0;
+    position: relative;
+    z-index: 4;
+    height: 61px;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .ssFOFObloc {
+    height: 62px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    margin: 0 auto;
+    margin-left: -3px;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .ssFOFO a {
+    background: var(--color1);
+    color: #fff;
+    padding: 5px;
+    margin-bottom: 14px;
+    display: block;
+    width: 286px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .descFO {
+    height: 145px;
+    padding-right: 10px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 210px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -60px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    max-width: 250px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: #fff;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 272px;
+    margin-top: -23px;
+    vertical-align: bottom;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .nbrMSG {
+    background: var(--color1);
+    color: #fff;
+    margin-top: 12px;
+    display: inline-block;
+    width: 121px;
+    padding: 9px;
+    margin-right: 0px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f13-"]+.blocFO .nbrSJT {
+    margin-left: 14px;
+}
+
+/***HRP2**/
+
+.forum-perso-link[href^="/f14-"]+.blocFO {
+    width: 333px;
+    height: 455px;
+    box-sizing: border-box;
+    margin: 0;
+    background: var(--bg2);
+    display: inline-block;
+    margin-left: -4px;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .blocFO1 {
+    display: block;
+    width: 333px;
+    height: 455px;
+    position: absolute;
+    background: var(--bg-color);
+    mix-blend-mode: var(--blend);
+    z-index: 2;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .blocleft {
+    width: 450px;
+    height: 86px;
+    padding: 20px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .forumlink {
+    max-width: 200px;
+    padding: 0px;
+    overflow: hidden;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .forumlink a {
+    color: #fff;
+    text-shadow: 0 0 5px rgb(0 0 0 / 90%);
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .lstSJT br {
+    display: none;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .blocmid {
+    background: var(--bgdesc);
+    width: 293px;
+    text-align: justify;
+    margin: 0;
+    vertical-align: top;
+    display: inline-block;
+    padding: 20px;
+    padding-right: 20px;
+    height: 188px;
+    overflow: hidden;
+    position: relative;
+    z-index: 4;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .avanameFO {
+    display: inline-block;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .lastavaFO {
+    display: block;
+    width: 45px;
+    height: 45px;
+    overflow: hidden;
+    border: 7px solid #000;
+    margin-left: 235px;
+    margin-top: 0;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .lastavaFO img {
+    height: 45px !important;
+    margin-left: 0px;
+    width: auto;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .blocright {
+    display: inline-block;
+    width: 292px;
+    vertical-align: top;
+    text-transform: uppercase;
+    overflow: hidden;
+    padding-right: 0;
+    position: relative;
+    z-index: 4;
+    height: 61px;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .ssFOFObloc {
+    height: 62px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    margin: 0 auto;
+    margin-left: -3px;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .ssFOFO a {
+    background: var(--color1);
+    color: #fff;
+    padding: 5px;
+    margin-bottom: 14px;
+    display: block;
+    width: 286px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .descFO {
+    height: 145px;
+    padding-right: 10px;
+    overflow: auto;
+    line-height: 13px;
+    color: #fff;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .lstMSG {
+    background: var(--color1);
+    max-width: 210px;
+    padding: 5px;
+    overflow: hidden;
+    color: #fff;
+    margin-top: -60px;
+    height: 16px;
+    margin-bottom: 5px;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .lstSJT {
+    background: var(--color1);
+    max-width: 250px;
+    padding: 5px;
+    padding-top: 7px;
+    overflow: hidden;
+    color: #fff;
+    height: 14px;
+    margin-top: 5px;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .iconMSG {
+    width: 20px;
+    height: 20px;
+    background: none;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 272px;
+    margin-top: -23px;
+    vertical-align: bottom;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .nbrMSG {
+    background: var(--color1);
+    color: #fff;
+    margin-top: 12px;
+    display: inline-block;
+    width: 121px;
+    padding: 9px;
+    margin-right: 0px;
+    text-align: center;
+}
+
+.forum-perso-link[href^="/f14-"]+.blocFO .nbrSJT {
+    margin-left: 14px;
+}
+
+/*******OLDPREZ*****/
+
+.CadrePRésentationIntérieur{
+    border: 1px solid white; color: black;
+  }
+  .CadreCaractèreIntérieur{
+    border: 1px solid white; color: black;
+  }
+  .BlocLienIntérieur{
+    border: 1px solid white; color: black;
+  }
+  
+  .CadreCaractère{
+    width: 330px;
+    padding: 10px;
+    background: #E9E9E9;
+    overflow: auto; 
+    height: 205px;
+    margin-left: 5px;
+  }
+  
+  .BlocLien{
+   width: 350px;
+      background: #E9E9E9;
+    overflow: Auto;
+    height: 200px;
+    padding: 10px;
+  }
+  .blocprez{
+   font-size: 9px; 
+    width: 375px; 
+    height: 160px; 
+    line-height: 10px; 
+    overflow-y: auto; 
+    overflow-x: hidden; 
+    margin-left: 10px; 
+    margin-top: 7px; 
+    padding: 5px; 
+    padding-top: 0px; 
+    padding-bottom: 0px; 
+    text-align: left; 
+  }
+  
+  .titreprez{
+   background: black;
+    color: var(--color7);
+    font-size: 20px;
+    height: 40px;
+    padding: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 385px;
+    overflow: hidden;
+    text-align: center;
+    valign: center;
+    font-family: oswald;
+    margin-left: 0px;
+  }
+  
+  .titreprez2{
+   background: black;
+    color: var(--huit-color);
+    font-size: 20px;
+    height: 40px;
+    padding: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 385px;
+    overflow: hidden;
+    text-align: center;
+    valign: center;
+    font-family: oswald;
+    margin-left: 0px;
+  }
+  
+  .presentation{background: black;
+    color: var(--huit-color);
+    font-size: 20px;
+    height: 40px;
+    padding: 5px;
+    padding-top: 10px;
+    width: 510px;
+    overflow: hidden;
+    text-align: center;
+    valign: center;
+    font-family: oswald;
+  }
+
+    .fullPDF{
+    margin: 0 auto;
+    padding: 0 auto;
+    }
+    .bgPDF{
+    width:800px;
+    height: 380px;
+    background: url('https://i.imgur.com/NHTO9LF.png');
+    }
+    .avaPDF{
+        display: inline-block;
+        border: 5px solid #1c1c1c;
+        margin: 0 auto;
+        padding: 0;
+        margin-top: 30px;
+        margin-left: 30px;
+        position: relative;
+        z-index: 4;
+    }
+    .pseudoPDF{
+    width: 425px;
+    background: none;
+    padding: 20px;
+    margin-left:10px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-family: arial;
+    text-shadow: 2px 2px 3px black;
+    display: inline-block;
+    margin-top: 0px;
+    vertical-align: top;
+        position: relative;
+        z-index: 4;
+    }
+    .quotePDF{
+    font-size: 14px;
+    font-family: arial;
+    text-shadow: 2px 2px 3px black;
+    text-transform: lowercase;
+    }
+    .infosPDF{
+    padding: 20px;
+    width:250px;
+    text-align: justify;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    display: inline-block;
+    height: 340px;
+    margin-top: -245px;
+    overflow: hidden;
+        position: relative;
+        z-index: 5;
+    }
+    .ttlePDF{
+    width: 250px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-family: arial;
+    text-shadow: 2px 2px 3px black;
+    display: inline-block;
+    text-align: center;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+    display:block;
+    position: relative;
+    z-index: 100;
+    }
+    .ttle1PDF{
+    width: 200px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-family: arial;
+    text-shadow: 2px 2px 3px black;
+    display: inline-block;
+    text-align: center;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    display:block;
+    margin-top:10px;
+    position: relative;
+    z-index: 100;
+    }
+    .ttle2PDF{
+    width: 200px;
+    color: white;
+    text-transform: uppercase;
+    font-size: 24px;
+    font-family: arial;
+    text-shadow: 2px 2px 3px black;
+    display: inline-block;
+    text-align: center;
+    border-bottom: 1px solid white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    display:block;
+    margin-top:10px;
+    position: relative;
+    z-index: 100;
+    }
+    .infosblocPDF{
+    margin-top: 20px;
+    height: 269px;
+    overflow: auto;
+    padding-right: 10px;
+    }
+    .separationPDF{
+        width: 800px;
+        height: 50px;
+        margin-top:-53px;
+        position:relative;
+        z-index:100;
+        background: rgb(6, 6, 6);
+    background: linear-gradient(0deg, rgb(6, 6, 6) 0%, rgba(6, 6, 6, 0) 100%);
+    }
+    .bloc1PDF{
+        width:800px;
+        height: auto;
+        background: rgb(6, 6, 6);
+        margin-top: -10px;
+    }
+    .physiquePDF{    
+        width: 720px;
+    background: none;
+    height: auto;
+    padding: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+    color: white;
+    overflow: auto;
+    text-align: justify;
+    display: inline-flex;
+    vertical-align: top;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+    .icnPHYSPDF{
+        display:inline-block;
+        margin-top: -35px;
+        margin-left: 60px;
+        border-radius: 250px;
+        border: 5px solid black;
+    }
+    .lienPDF{
+        width: 225px;
+    height: 128px;
+    background: rgb(31, 31, 31);
+    margin-bottom: 20px;
+    filter: saturate(0);
+    }
+    .lienimgPDF{
+        opacity: 1;
+        z-index: 4;
+    position:relative;
+    transition: all .5s ease;
+    }
+    .lienimgPDF:hover{
+        opacity: 0;
+    transition: all .5s ease;
+    }
+    .descPDF{
+    overflow: auto;
+        width: 205px;
+    height: 88px;
+    margin-top: -125px;
+    padding: 10px;
+    line-height: 12px;
+    z-index: 3;
+    position:relative;
+    }
+    .colorPDF{
+        mix-blend-mode: multiply;
+        background-color: var(--bg-color);
+        position: absolute;
+        z-index: 4;
+        height: 380px;
+        width: 800px; 
+    }
+    .txtPDF{
+        border: 1px solid rgb(38, 38, 38);
+        width: 800px;
+        color: rgb(72, 72, 72);
+        text-align: justify;
+        padding: 30px;
+        margin: 0 auto;
+        background: #0f0f0f;
+        height:auto;
+    }
+
+    /**** PREDEF *****/
+
+    .fullPDF2{
+        margin: 0 auto;
+        padding: 0 auto; font-size: 12px;
+        }
+        .bgPDF2{
+        width:800px;
+        height: 380px;
+        background: url('https://i.imgur.com/NHTO9LF.png');
+        }
+        .avaPDF2{
+            display: inline-block;
+            border: 5px solid #1c1c1c;
+            margin: 0 auto;
+            padding: 0;
+            margin-top: 30px;
+            margin-left: 30px;
+            position: relative;
+            z-index: 4;
+        }
+        .pseudoPDF2{
+        width: 425px;
+        background: none;
+        padding: 20px;
+        margin-left:10px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        margin-top: 0px;
+        vertical-align: top;
+            position: relative;
+            z-index: 4;
+        }
+        .quotePDF2{
+        font-size: 14px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        text-transform: lowercase;
+        }
+        .infosPDF2{
+        padding: 20px;
+        width:250px;
+        text-align: justify;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        display: inline-block;
+        height: 340px;
+        margin-top: -240px;
+        overflow: hidden;
+            position: relative;
+            z-index: 5;
+        }
+        .ttlePDF2{
+        width: 250px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        display:block;
+        position: relative;
+        z-index: 100;
+        }
+        .ttle1PDF2{
+        width: 200px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        display:block;
+        margin-top:10px;
+        position: relative;
+        z-index: 100;
+        }
+        .ttle2PDF2{
+        width: 200px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        display:block;
+        margin-top:10px;
+        position: relative;
+        z-index: 100;
+        }
+        .infosblocPDF2{
+        margin-top: 20px;
+        height: 269px;
+        overflow: auto;
+        padding-right: 10px;
+        }
+        .separationPDF2{
+            width: 800px;
+            height: 50px;
+            margin-top:-50px;
+            position:relative;
+            z-index:100;
+            background: rgb(6, 6, 6);
+        background: linear-gradient(0deg, rgb(6, 6, 6) 0%, rgba(6, 6, 6, 0) 100%);
+        }
+        .bloc1PDF2{
+            width:800px;
+            height: auto;
+            background: rgb(6, 6, 6);
+            margin-top: -10px;
+        }
+        .physiquePDF2{    
+            width: 720px;
+        background: none;
+        height: auto;
+        padding: 20px;
+        margin-top: 20px;
+        margin-left: 20px;
+        color: white;
+        overflow: auto;
+        text-align: justify;
+        display: inline-flex;
+        vertical-align: top;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+        .icnPHYSPDF2{
+            display:inline-block;
+            margin-top: -35px;
+            margin-left: 60px;
+            border-radius: 250px;
+            border: 5px solid black;
+        }
+        .lienPDF3{
+            width: 225px;
+        height: 128px;
+        background: rgb(31, 31, 31);
+        margin-bottom: 20px;
+        filter: saturate(0);
+        }
+        .lienimgPDF3{
+            opacity: 1;
+            z-index: 4;
+            width: 225px!important;
+        height: 128px;
+        position:relative;
+        transition: all .5s ease;
+        }
+        .lienimgPDF3 img{
+            opacity: 1;
+            z-index: 4;
+            width: 225px!important;
+        height: 128px;
+        position:relative;
+        transition: all .5s ease;
+        }
+        .lienPDF3:hover .descPDF2{
+            opacity: 1;
+            z-index: 4;
+        transition: all .5s ease;
+        }
+
+        .lienPDF3:hover .lienimgPDF3 {
+            opacity: 0;
+        }
+
+        .descPDF2{
+        overflow: auto;
+        opacity: 0;
+        transition: all .5s ease;
+            width: 205px;
+        height: 99px;
+        margin-top: -125px;
+        padding: 10px;
+        line-height: 12px;
+        z-index: 3;
+        position:relative;
+        }
+        .colorPDF2{
+            mix-blend-mode: multiply;
+            background-color: var(--bg-color);
+            position: absolute;
+            z-index: 4;
+            height: 380px;
+            width: 800px; 
+        }
+        .txtPDF2{
+            border: 1px solid rgb(38, 38, 38);
+            width: 800px;
+            color: rgb(72, 72, 72);
+            text-align: justify;
+            padding: 30px;
+            margin: 0 auto;
+            background: #0f0f0f;
+            height:auto;
+        }
+
+
+    /********* ADMIN *********/
+
+    .txtADM{
+        border: 1px solid rgb(38, 38, 38);
+        width: 540px;
+        color: rgb(72, 72, 72);
+        text-align: justify;
+        padding: 30px;
+        margin: 0 auto;
+        background: #0f0f0f;
+    }
+    .txtADMint{
+        background: rgb(0, 0, 0);
+        padding: 30px;
+    }
+    .ttlADM{
+    background: var(--bg3);
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 10px;;
+    }
+    .imgADM img{
+        width: 540px;
+        height: auto; 
+    }
+    .imgADM{
+        height: 220px;
+        width: 540px; 
+        overflow: hidden; 
+        box-shadow: inset 0 0 10px #dcb56e;
+        filter: saturate(0);
+        position: relative;
+        z-index: 1;
+    }
+    .colorADM{
+        mix-blend-mode: multiply;
+        background-color: var(--bg-color);
+        position: absolute;
+        z-index: 4;
+        height: 220px;
+        width: 540px; 
+    }
+    .sepADM{
+    width: 540px;
+    height: 50px;
+    margin-top:-50px;
+    position:relative;
+    z-index:100;
+    background: rgb(0, 0, 0);
+background: linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%);
+    }
+    .ssADM{
+    border-bottom: 2px dotted var(--bg3);
+    color: var(--bg3);
+    font-weight: bold;
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    }
+    .nbrADM{
+        color: #000000;
+    font-weight: bold; 
+    float: left;
+    background: var(--bg3);
+    outline-offset: -10px;
+    outline: 1px solid black;
+    padding: 15px;
+    margin-right: 10px;  
+    font-size: 16px;
+    }
+    .titreADM{    
+        position: absolute;
+    color: var(--bg3);
+    z-index: 200;
+    background: rgb(0, 0, 0);
+    padding: 25px;
+    box-shadow: 0 0 10px #000000;
+    margin: 0 auto;
+    margin-top: 70px;
+    font-weight: bold;
+    font-size: 20px;
+    text-transform: uppercase;
+    outline-offset: -15px;
+    outline: 1px solid var(--bg3);
+    }
+    .red{
+        width: 50px; 
+        height: 50px;
+        border-top: 2px solid var(--bg3);
+        border-left: 2px solid var(--bg3);
+        position: absolute;
+        z-index: 300;
+        margin-top: 20px;
+        margin-left: -440px;
+    }
+    .red1{
+        width: 50px; 
+        height: 50px;
+        border-bottom: 2px solid var(--bg3);
+        border-right: 2px solid var(--bg3);
+        position: absolute;
+        z-index: 300;
+        margin-top: 120px;
+        margin-left: 440px;
+    }
+    .titreADMout{
+        width: 540px;
+        display: flex; 
+        align-content: center; 
+        justify-content: center; 
+        flex-direction: row 
+    }
+    .txtADM u{text-decoration: none;
+        border-bottom: 3px solid var(--bg3);
+    }
+    .txtADM b{
+        color: var(--bg3);
+        font-weight: bold;
+    }
+    .txtADM i{
+        color: var(--bg-color);
+    }
+
+
+    /************* PRESENTATION NEW ************/
+
+    .fullPDF{
+        margin: 0 auto;
+        padding: 0 auto;
+        }
+        .bgPDF{
+        width:800px;
+        height: 460px;
+        background: url('https://i.imgur.com/NHTO9LF.png');
+        }
+        .pseudoPDF{
+        width: 425px;
+        background: none;
+        padding: 20px;
+        margin-left:10px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        margin-top: -180px;
+        vertical-align: middle;
+        }
+        .quotePDF{
+        font-size: 14px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        text-transform: lowercase;
+        }
+        .infosPDF{
+        padding: 20px;
+        width:250px;
+        text-align: justify;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        display: inline-block;
+        height: 420px;
+        overflow: hidden;
+        }
+        .ttlePDF{
+        width: 250px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        display:block;
+        position: relative;
+        z-index: 100;
+        }
+        .ttle1PDF{
+        width: 200px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        display:block;
+        margin-top:10px;
+        position: relative;
+        z-index: 100;
+        }
+        .ttle2PDF{
+        width: 200px;
+        color: white;
+        text-transform: uppercase;
+        font-size: 24px;
+        font-family: arial;
+        text-shadow: 2px 2px 3px black;
+        display: inline-block;
+        text-align: center;
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        display:block;
+        margin-top:10px;
+        position: relative;
+        z-index: 100;
+        }
+        .infosblocPDF{
+        margin-top: 20px;
+        height: 335px;
+        overflow: auto;
+        padding-right: 10px;
+        }
+        .separationPDF{
+            width: 800px;
+            height: 50px;
+            margin-top:-53px;
+            position:relative;
+            z-index:100;
+            background: rgb(57,57,57);
+        background: linear-gradient(0deg, rgba(57,57,57,1) 0%, rgba(57,57,57,0) 100%);
+        }
+        .bloc1PDF{
+            width:800px;
+            height: 240px;
+            background: rgb(57,57,57);
+            margin-top: -10px;
+        }
+        .physiquePDF{
+            width: 400px;
+            background: none;
+            height: 100px;
+            padding: 20px;
+            margin-top: 20px;
+            margin-left: 20px;
+            color: white;
+            overflow: auto;
+            text-align: justify;
+            display:inline-block;
+            vertical-align: top;
+        }
+        .icnPHYSPDF{
+            display:inline-block;
+            margin-top: -35px;
+            margin-left: 60px;
+            border-radius: 250px;
+            border: 5px solid black;
+        }
+        .separationPDF1{
+            width: 800px;
+            height: 50px;
+            margin-top:-0px;
+            position:relative;
+            z-index:100;
+            background: rgb(57,57,57);
+        background: linear-gradient(180deg, rgba(57,57,57,1) 0%, rgba(57,57,57,0) 100%);
+        }
+        .bloc2PDF{
+            padding: 0px;
+            width: 800px;
+            background:#1c1c1c;
+            color: white;
+            margin-top: -50px;
+            height: 260px;
+            display: inline-block;
+        }
+        .mentalPDF{
+            margin-top: 20px;
+            margin-left:20px;
+            width: 400px;
+            text-align:justify;
+            padding:20px;
+            height: 100px;
+            overflow: auto;
+            display: inline-block;
+            vertical-align: top;
+        }
+        .funPDF{
+        padding: 20px;
+        width:250px;
+        text-align: justify;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        display: inline-block;
+        height: 215px;
+        overflow: hidden;
+        margin-left: 20px;
+        margin-top: -55px
+        }
+        .funfactPDF{
+          margin-top:20px; 
+          height:140px;
+          padding-right: 10px;
+          overflow: auto;  
+        }
+        .bloc3PDF{
+            background: rgb(57,57,57);
+            margin-top: -10px;
+        }
+        .histoirePDF{
+         color: white;
+         padding: 40px; 
+         text-align: justify;
+        }
+        .hrpPDF{
+         width: 800px;
+         height: 130px;
+         background: #1c1c1c;  
+         margin-top: -50px 
+        }
+        .iconhrpPDF{
+            position:relative;
+            z-index: 100;
+            margin-left: 40px;
+            display: inline-block;
+            vertical-align: top;
+        }
+        .hrptxtPDF{
+            color: white;
+            text-align:justify;
+            display: inline-block;
+            width: 600px;
+            vertical-align: top;
+        }
+        .hrpinfoPDF{padding-left: 20px; margin-top:10px;
+        height: 50px; overflow: auto; padding-right: 10px;}
+
+
+        /*****PrezNEW****/
+.przBOXfull .przBOX1, .przBOXfull .przBOX2, .przBOXfull .przBOX3, .przBOXfull .przBOX4, .przBOXfull .przPJ {
+    margin: 0 auto;box-sizing: border-box;
+} 
+
+.przBOX1{
+width: 640px; height: 350px; border-left: 40px solid #201d2a; background: #201d2a; text-align: justify;	
+}
+.przBOX1img{
+border-left: 40px solid #44375c;display: inline-block;	
+}
+.przInside1{
+width: 300px; background: #201d2a; display: inline-block; vertical-align: top; height: 305px; padding:20px;	
+}
+.przQuote{
+border-bottom: 4px solid #706d7d; height: 80px; font-size: 26px; font-family: arial; padding: 10px; padding-right: 20px; text-align: right; color: #706d7d; margin-right: -20px!important; overflow: hidden; width: 350px; line-height: 28px; vertical-align: bottom;
+}
+.infopad{
+padding: 20px;	
+}
+.przInfo{
+margin-top: 20px; padding-right: 10px; height: 105px; overflow: auto;	
+}
+.przPseudo{
+background: #706d7d; height: 31px; font-size: 36px; font-family: arial; padding: 10px; padding-right: 20px; text-align: right; color: #201d2a; margin-left: -50px!important; overflow: hidden; width: 410px; line-height: 28px; vertical-align: bottom; margin-top: 10px;	
+}
+.przBOX2{
+width: 640px; background: #44375c; color: #706d7d; text-align: justify;	
+}
+.przHist{
+border-bottom: 4px solid #201d2a; height: 50px; font-size: 36px; font-family: arial; padding: 10px; padding-right: 20px; text-align: left; color: #201d2a; margin-right: -20px!important; overflow: hidden; width: 350px; line-height: 28px; vertical-align: bottom;	
+}
+.przHistInt{
+border-left: 40px solid #201d2a; padding: 40px;	
+}
+.przBOX3{
+width: 640px; background: #201d2a; color: #706d7d; text-align: justify;	
+}
+.przMent{
+border-bottom: 4px solid #44375c; height: 50px; font-size: 36px; font-family: arial; padding: 10px; padding-right: 20px; text-align: left; color: #44375c; margin-right: -20px!important; overflow: hidden; width: 560px; line-height: 28px; vertical-align: bottom; text-align: right; margin-left: 40px;	
+}
+.przMentInt{
+padding: 40px;	
+}
+.przMentInside{
+display:inline-block; height: 250px; overflow: auto; padding-right: 10px; width: 320px;	
+}
+.przBOX3img{
+display: inline-block; margin-left: 20px;	
+}
+.przBOX4{
+width: 640px; background: #44375c; color: #706d7d; text-align: justify;	
+}
+.przPhysInt{
+padding: 40px; padding-top: 0px; border-right: 40px solid #201d2a	
+}
+.przPhys{
+border-bottom: 4px solid #201d2a; height: 50px; font-size: 36px; font-family: arial; padding: 10px; padding-right: 20px; text-align: left; color: var(--color3); overflow: hidden; width: 520px; line-height: 28px; vertical-align: bottom; text-align: left; margin-left: -40px; padding-left: 40px; margin-bottom: 40px;	
+}
+.przBOX4img{
+display: inline-block; margin-right: 20px;	
+}
+.przPhysInside{
+display:inline-block; height: 250px; overflow: auto; padding-right: 10px; width: 280px;
+}
+.przPJ{
+background: #201d2a; color: #706d7d; padding: 40px; width: 640px;	
+}
+.przPJint{
+height: 94px; overflow: auto; width: 400px; padding-left: 10px; display: inline-block; text-align: justify; padding-right: 10px;	
+}
+.przPJimg{
+display: inline-block; margin-left: 20px;	
+}
+
+/**************postadminOLD*****************/
+
+.bloctexte1{
+    width: 340px;
+     background: white;
+   text-align: justify;
+     padding:60px;
+     line-height: 12px;
+     font-size: 12px;
+     background: #d5d5d5;
+     color: #171717;
+   }
+   .bloctexte2{
+    width: 500px;
+   text-align: justify;
+     padding:15px;
+     line-height: 12px;
+     font-size: 12px;
+     background: #aaaaaa;
+     color: #232323;
+   }
+   .bloctexte3{font-size:11px; line-height:11px;
+    width: 500px;
+     background: #d5d5d5;
+   }
+   .bloctexte{
+    width: 500px;
+   text-align: justify;
+     padding:10px;
+   }
+   
+   .ssTLT{
+   border-bottom: 1px dotted #232323;  
+     width: 100%; 
+     font-weight: bold;
+     color: black;
+     padding-bottom: 5px;
+   }
+   .ssTLT span{
+     font-weight: normal;
+   }
+   
+   .iconTTL{
+    width: 115px;
+     border: 5px solid #d5d5d5;
+     right: 0px;
+   }
+   
+   .Titre3B{
+     height: auto;
+     Width: 340px;
+     text-align: left;
+     background: #201d2a;
+     font-size: 34px;
+   font-family: 'Big Shoulders Text'; 
+     text-transform:uppercase;
+     padding: 60px;
+     color: white;
+     line-height: 34px;
+     margin-bottom: 0px;
+     padding-top: 30px;
+     padding-bottom: 30px;
+   }
+   
+   .Titre2B{
+     background: url('https://zupimages.net/up/20/13/rbyx.png'); 
+     border: none;
+     height: 22px;
+     Width: 800px;
+     font-size: 24px;
+     font-family: verdana;
+     padding: 10px;
+     color: white;
+     margin-bottom: 5px;
+   }
+   
+   
+   .titreZ1{
+     margin-right: 10px;
+     line-height: 38px;
+     width: 200px; 
+     font-size: 34px;
+   font-family: 'Big Shoulders Text'; 
+     text-transform:uppercase;
+   }
+   .titreZ2{
+     color: var(--color10);
+     margin-right: 10px;
+     line-height: 38px;
+     width: 850px; 
+     font-size: 40px;
+     text-align: center;
+     font-weight: bold;
+   font-family: 'Big Shoulders Text'; 
+     text-transform:uppercase;
+   }
+   .titreZ3{
+   font-size: 18px;  
+   font-family: 'Big Shoulders Text';
+     line-height: 27px;
+     color: #171717;
+   }
+   .titreZ4{
+   height: 50px;
+   overflow: auto;
+   background: #d5d5d5;
+   opacity: 0.5;
+   font-size: 12px;
+     text-transform: none;
+     line-height: 13px;
+     font-family: arial;
+   color: #706d7d;
+     padding: 5px;
+     text-align: justify;
+   }
+   .blocPREZ2{
+   width: 245px;
+     background: #d5d5d5;
+     height: 180px; 
+     line-height: 12px;
+     font-family: 'arial';
+     font-size: 12px;
+     text-align: justify;
+     overflow: auto;
+     padding: 10px;
+     color: grey;
+     padding-right: 15px;
+     margin-left: -100px; position: relative;
+     color: #171717;
+   }
+   .blocTRI{
+   width: 0; position: relative;
+   height: 0; margin-left: -189px; z-index: 3 !important;
+   border-style: solid; 
+   border-width: 0 0 200px 100px;
+   border-color: transparent transparent #d5d5d5 transparent;  
+   }
+   .blocPREZ3{
+   width: 247px;
+     background: #d5d5d5;
+     height: 180px; 
+     line-height: 12px;
+     font-family: 'arial';
+     font-size: 12px;
+     text-align: justify;
+     overflow: auto;
+     padding: 10px;
+     color: grey;
+     padding-right: 15px; position: relative;
+     color: #171717;
+   }
+   .blocTRI1{
+   width: 0; position: relative;
+   height: 0; z-index: 3 !important;
+   border-style: solid; 
+   border-width: 100px 0 200px 0px;
+   border-color: transparent transparent #d5d5d5 transparent;  
+   }
+   .libre{
+   color: #92a491;  
+   }
+   .pris{
+   color: #a49191;  
+   }
+   .wonderland{
+   background:#65161c; 
+      background-color: #65161c;   
+   }
+   .wonderland a{
+   color: white;    
+   }
+   .memeland{
+   background:#536D87;
+      background-color: #536D87;    
+   }
+   .memeland a{
+   color: white;    
+   }
+   .wonderland a{
+   color: white;    
+   }
+   .lostland{
+   background:#7A7A7A;
+      background-color: #7A7A7A; 
+   }
+   .lostland a{
+   color: white;    
+   }
+   .ambulant{
+     background: #6a348f;
+      background-color: #6a348f;
+   }
+   .vallhaland{
+    background: #b98140;;
+     background-color: #b98140;;
+  }
+  .vallhaland a{
+    color: white; 
+   }
+   .ambulant a{
+    color: white; 
+   }
+   .pnj1{
+     background: #62375F;
+      background-color: #62375F;
+     }
+   .pnj a{
+   color: white;    
+   }
+   .pnjtxt{
+    color: #62375F;
+     }
+   .wonderlandtxt{
+   color:#65161c;    
+   }
+   .memelandtxt{
+   color:#536D87;    
+   }
+   .lostlandtxt{
+   color:#7A7A7A;  
+   }
+   .ambulanttxt{
+   color: #6a348f;
+   }
+   .vallhalandtxt{
+    color: #b98140;
+    }
+   .CadrePrésentation{
+    width: 347px;
+     padding: 10px;
+     background: #E9E9E9;
+     overflow: auto;
+     height: 172px;
+     margin-left: 5px;
+   }
+   
+   .CadrePRésentationIntérieur{
+     border: 1px solid white; color: black;
+   }
+   .CadreCaractèreIntérieur{
+     border: 1px solid white; color: black;
+   }
+   .BlocLienIntérieur{
+     border: 1px solid white; color: black;
+   }
+   
+   .CadreCaractère{
+     width: 330px;
+     padding: 10px;
+     background: #E9E9E9;
+     overflow: auto; 
+     height: 205px;
+     margin-left: 5px;
+   }
+   
+   .BlocLien{
+    width: 350px;
+       background: #E9E9E9;
+     overflow: Auto;
+     height: 200px;
+     padding: 10px;
+   }
+   
+   /*******OLDPREZ*****/
+   
+   .CadrePRésentationIntérieur{
+     border: 1px solid white; color: black;
+   }
+   .CadreCaractèreIntérieur{
+     border: 1px solid white; color: black;
+   }
+   .BlocLienIntérieur{
+     border: 1px solid white; color: black;
+   }
+   
+   .CadreCaractère{
+     width: 330px;
+     padding: 10px;
+     background: #E9E9E9;
+     overflow: auto; 
+     height: 205px;
+     margin-left: 5px;
+   }
+   
+   .BlocLien{
+    width: 350px;
+       background: #E9E9E9;
+     overflow: Auto;
+     height: 200px;
+     padding: 10px;
+   }
+   .blocprez{
+    font-size: 9px; 
+     width: 375px; 
+     height: 160px; 
+     line-height: 10px; 
+     overflow-y: auto; 
+     overflow-x: hidden; 
+     margin-left: 10px; 
+     margin-top: 7px; 
+     padding: 5px; 
+     padding-top: 0px; 
+     padding-bottom: 0px; 
+     text-align: left; 
+   }
+   
+   .titreprez{
+    background: black;
+     color: #C4BBC6;
+     font-size: 20px;
+     height: 40px;
+     padding: 5px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     width: 385px;
+     overflow: hidden;
+     text-align: center;
+     vertical-align: center;
+     font-family: oswald;
+     margin-left: 0px;
+   }
+   
+   .titreprez2{
+    background: black;
+     color: #ccbc89;
+     font-size: 20px;
+     height: 40px;
+     padding: 5px;
+     padding-top: 10px;
+     padding-bottom: 10px;
+     width: 385px;
+     overflow: hidden;
+     text-align: center;
+     valign: center;
+     font-family: oswald;
+     margin-left: 0px;
+   }
+   
+   .presentation{background: black;
+     color: #ccbc89;
+     font-size: 20px;
+     height: 40px;
+     padding: 5px;
+     padding-top: 10px;
+     width: 510px;
+     overflow: hidden;
+     text-align: center;
+     valign: center;
+     font-family: oswald;
+   }
+   
+   
+   .cadredroite{
+     border: 4px solid #0a0e30;
+     padding: 5px;
+     width: 298px; 
+     height: 326px;
+     overflow: auto;
+     background: #0c0b1b;
+     color: #d0d0d0;
+     text-align: justify;
+   }
+   .cate
+   {
+     width: 530px;
+     height: 241px;
+     overflow: hidden;
+     border: 0px solid black;
+     background: #ffffff;
+   }
+   .cate_description
+   {
+     position: relative;
+     z-index: 1;
+     width: 520px;
+     height: 231px;
+     margin-left: -0px;
+     margin-top: -240px;
+     text-align: left;
+     font-size: 10px;
+     color: #f8ca70;
+     padding: 5px;
+     overflow: auto; 
+     text-align: justify;
+     
+   overflow-x: hidden;
+   }
+   
+   .cate_img
+   {
+     position: relative;
+     z-index: 2;
+     width: 530px;
+     height: 241px;
+       transform: all;
+   -moz-transform: all;
+   -o-transform: all;
+   -htm-transform: all;
+   -webkit-transform: all;
+   transition: 1s;
+   -moz-transition: 1s;
+   -o-transition: 1s;
+   -htm-transition: 1s;
+   -webkit-transition: 1s;
+     margin-top: -0px;
+   }
+   .cate:hover .cate_img
+   {
+   margin-left: -530px;
+   transform: all;
+   -moz-transform: all;
+   -o-transform: all;
+   -htm-transform: all;
+   -webkit-transform: all;
+   transition: 1s;
+   -moz-transition: 1s;
+   -o-transition: 1s;
+   -htm-transition: 1s;
+   -webkit-transition: 1s;
+     opacity: 0.15;
+       filter: alpha(opacity=15); /* For IE8 and earlier */
+   }
+
+   a.imginfo {
+    position: relative;
+    color: #9c3976;
+    text-align: center;
+    font-size: 12px;
+    }
+    
+    a.imginfo span {
+    display: none;
+    -moz-border-radius: 0px 5px 0px 5px;
+    -webkit-border-radius: 0px 5px 0px 5px;
+    border-radius: 0px 5px 0px 5px;
+    }
+    
+    a.imginfo hover {
+    background: none;
+    z-index: 700;
+    }
+    
+    a.imginfo:hover span {
+    margin-top: 0px;
+    display: block;
+    position: absolute;
+     z-index:800;
+    overflow: hidden !important;
+    white-space: normal;
+    text-align: center;
+    text-decoration: none !important;
+    width: 350px;
+    background: #728459;
+    padding: 0px;
+    border: 2px solid #222120;
+    }
+
+.TW:hover{
+filter: blur(0px);
+transition: all 0.6s ease;
+}
+.TW{
+filter: blur(2px);
+transition: all 0.6s ease;
+}
+
+  .blocLKStotal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+      margin-top: 0px;
+      padding-top: 0px;
+    }
+    .blocLKS2 {
+    background: #313131;
+    border: 5px solid #111;
+    color: #eee;
+    margin: 10px 0 0;
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    }
+    .bodyLKS {
+    position: relative;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    }
+    .avaLKS {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    background-position: center;
+    background-size: 250px;
+    transition: all 0.6s ease;
+    }
+    .descLKS1 {
+    background: #111;
+    border: 20px solid transparent;
+    padding-right: 5px;
+    overflow: auto;
+    text-align: justify;
+    font-family: arial;
+    font-size: 10px;
+    width: calc(100% - 45px);
+    height: 150px;
+    }
+    .infoLKS1 {
+    background: rgba(0,0,0,.8);
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid #000;
+    width: calc(100% - 12px);
+    padding: 5px;
+    text-align: center !important;
+    }
+    .infoLKS1 span{font-size: 11px;
+    color: grey;
+    text-align: center !important;
+    }
+    .infoLKS1 a{
+    color: #fff;
+    }
+    .hideLKS {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.5s ease;
+    }
+    .bodyLKS:hover .hideLKS:hover {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 1;
+    transform: scale(1);
+    transition: all 0.5s ease;
+    }
+    .blocLKS2:hover .avaLKS{
+    transform: scale(1.3);
+    filter: grayscale(.8) blur(2px);
+    }
+    .avaLKS:hover {
+    transform: scale(1.3);
+    filter: grayscale(.8) blur(2px);
+    }
+    .nameLKS {
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    font-family: arial;
+    font-size: 14px;
+    letter-spacing: 2px;
+    overflow: hidden;
+    text-transform: uppercase;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+    border-bottom: 5px solid #111;
+    text-shadow: -1px -1px 0 #222, 1px -1px 0 #222, -1px 1px 0 #222, 1px 1px 0 #222;
+    }
+
+
+    .fullRS4{margin:0 auto;width:800px;}.introRS4{width:800px; background:#000000; color: grey; overflow: hidden;} .headRS4{ width: 800px; height: 400px; -webkit-border-radius: 500px / 200px; -moz-border-radius: 500px / 200px; border-radius: 500px / 200px; margin-top: -250px; filter: saturate(0); background-size: 100%!important; position: relative; z-index: 1;}.headerRS4{width: 800px; margin: 0 auto; margin-top: -140px; position: relative; z-index: 4; text-align: center;}.pseudoRS4{font-family: 'Sassy Frass', cursive; font-size: 50px; text-shadow: 0px 0px 5px #000000,0px 0px 5px #000000,0px 0px 5px #000000; color: white;}.quoteRS4{background: rgba(0,0,0, 0.85); margin: 0 auto; padding: 10px; min-width: 200px; text-align: center;}.iconRS4{width: 100px; border: 10px solid #000000; border-radius: 100px; margin-top: 20px;}.bloc1RS4{width: 800px;}.row1RS4{display: inline-block; background: #343434; padding: 20px; border-radius: 0 10px 10px 0; width: 200px;}.row1RS4ins{overflow: auto; height: 200px;vertical-align: top;}.row2RS4{display: inline-block; margin-left: 20px; padding-right: 20px; height: 240px; width: 520px; vertical-align: top;}.resumRS4{height: 200px; overflow: auto; margin-top: 20px; padding-right: 10px;}.ttlRS4{background: #343434; padding: 40px; text-align: center;}.rowIMGRS4{filter: saturate(0); width: 400px; height: 400px; display: inline-block;}.rowIMGblocRS4{width: 360px; height: 360px; overflow: auto; padding: 20px; display: inline-block;}.blocRPRS4{height: 400px; width: 800px; overflow: hidden;}.bgRS4{background: url('https://i.imgur.com/WwMWZB4.png'); filter: blur(7px); height: 500px; width: 900px; overflow: hidden; margin-left: -50px; margin-top: -50px; position: relative; z-index: 1;}.blocRPsRS4{width: 700px; height: 300px; background: black; padding: 20px; overflow: auto; margin-top: -370px; margin-left: 30px; position: relative; z-index: 4;}
